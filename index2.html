@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+</head>
+<body onload="welcome()">        <!--onload = event ที่1 =ใช้ในส่วน body เท่านั้น-->     
+    <h1 id="output">เรียน dom event</h1>  
+    <div id="box">
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ratione fugiat adipisci exercitationem quaerat at nulla minus ut expedita voluptatem dolorem, itaque distinctio maxime unde est sapiente deserunt a illum odit!</p>
+    </div>
+    <label for="">ชื่อ</label>
+    <input type="text" placeholder="ป้อนชื่อของคุณ"onfocus="hightlight(this)" onblur="unhightlight(this)"> 
+    <textarea name="" id="menu" cols="30" rows="10" onfocus="hightlight(this)" onblur="unhightlight(this)"></textarea>
+            <!-- onfocus=event2=คลื๊กตำแหน่ง  onblur=event3=ไปชี้ที่อืน -->
+
+    <label for="">เลือกรถยนต์ของคุณ</label>        
+    <select name="" id="info" onchange="getmenu()">  <!--onchange=event3=เปลี่ยนตัวเลือก-->
+        <option value="toyota">รถtoyota</option>
+        <option value="้honda">รถhonda</option>
+        <option value="nissan">รถnissan</option>
+    </select>
+    <p id="display"></p>  
+                        <!-- onmouseover=event4=ไปชี้ ,onmouseout=event5=เอาออก -->
+    <a href=""onmouseover="hightlight1(this)" onmouseout="unhightlight1(this)">menu1</a>
+    <a href=""onmouseover="hightlight2(this)" onmouseout="unhightlight2(this)">menu2</a>
+
+
+               <!-- eventListener=eventที่ไม่ต้องเขียนใน html,เขียนใน javaอย่างเดียวได้เลย -->
+
+    <label for="">เลือกสายการเรียนของคุณ</label>
+    <select name=""id="menu">
+    
+    <option value=" ai">ปัญญาประดิษฐ์</option>
+    <option value=" sci">วิทยาการคอม</option>
+    <option value=" it">เทคโนโลยี่</option>  
+    </select >
+
+    <label for="">เลือกภาษาเรียน</label>
+    <select name1=""id="joe">
+        <option value="java">จาวาสคริป</option>
+        <option value="pyth">ไพทรอน</option>
+        <option value="php">php</option>
+    </select>
+
+
+
+    <button id="btn">ปุ๋มแจ้งเตือน</button>
+
+   
+    
+    <script src="app8.js"></script>
+    <script src="app9.js"></script>
+   
+          
+    
+
+
+
+
+
+   
+</body>
+</html>
+    
+
+ 
+
+    
+
+
+

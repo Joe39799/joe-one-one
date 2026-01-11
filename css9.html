@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>การทำแบบcurssor</title>
+    <style>
+        img{
+            width: 200px;
+            height: 200px;
+           
+        }
+        img:hover{         /*hover=นำเม๊าไปวาง แสงลดจาก1=ค่าเริ่มต้นเป็น0.7*/
+            opacity: 0.7;
+            cursor: pointer; /*ตัวชี้ของเม้าเมื่อไปชี้ภาพ จากลูกศรเปลี่ยนเป็นรูปมือ*/
+        }                    /*cursor=ตัวชี้  pointer=รูปมือ*/
+       
+       
+        h1{
+            opacity:0.7;           /*สว่าง .07 ไปสว่าง 1 */
+        }
+        h1:hover{
+            opacity: 1;
+            cursor:progress ;  /*รูปเหมือนกำลังโหลด*/
+            color: black;
+            text-decoration: underline;
+
+        }
+        li:hover{
+            cursor: col-resize;
+            color: aqua;
+            text-decoration: line-through;
+        }
+        div{
+            width: 200px;  /*กำหนดบล็อกครอบตัวหนังสือไว้*/
+            height: 200px;
+            border:3px dotted red ;  /* overflow=การควบคุม*/
+            overflow:auto;  /* visible=ค่าเริ่มต้น=ปล่อยเห็นหมดได้*/
+                               /* hidden=ปิดหมด*/
+           }   /*auto=มีscroll barออัตโนม้ติ, scroll=ใ้ห้มีการเลื่อนดูเนื้อหาที่บังได้*/
+        div:hover{
+            background-color: burlywood; 
+            color: blue; 
+            cursor: cell;
+            border: 5px solid yellow;
+        }
+      
+
+       
+
+    </style>
+
+</head>
+<body>
+    <img class="img-1" src="https://images.pexels.com/photos/34148380/pexels-photo-34148380.jpeg">
+    <img class="img-2" src="https://images.pexels.com/photos/34148380/pexels-photo-34148380.jpeg">
+    <img class="img-2" src="https://images.pexels.com/photos/34148380/pexels-photo-34148380.jpeg">
+    <h1>CHALEAMKIAT</h1>
+    <ul>
+        <li>A</li>
+        <li>B</li>
+        <li>C</li>
+    </ul>
+    <div>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque explicabo aperiam itaque possimus fuga enim facere doloremque impedit laboriosam at! Voluptatibus molestiae iure debitis aperiam veniam voluptatum voluptates iusto, est repudiandae reiciendis cumque quas sed? Sunt iste explicabo harum excepturi. ipsum dolor sit amet consectetur adipisicing elit. Non eaque id, suscipit qui obcaecati esse sapiente. Enim voluptas modi ad.
+    </div>
+
+   
+</body>
+
+</html>
+       

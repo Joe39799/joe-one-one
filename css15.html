@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>การจัดแบบระบุพื้นที่(ใช้เป็นมาตราฐาน)</title>
+    <style>
+        .grid-container{
+            display: grid;                          /*1fr=1ส่วน , 3fr=3ส่วน  รวม 4 ส่วน*/
+           /* grid-template-columns: 1fr 3fr 1fr; */       /* อัตาส่วนความกว้างแต่ละคอลัม= 2คอลัม*/
+           /* grid-template-rows: 4fr 11fr 2fr ;*/      /*อัตราส่วนความสูงของแถวแต่ละแถว ใน3แถว*/
+            grid-template:                         /* ถ้าให้ละเอียดต้องซอย คอลัมและแถว*/
+                      
+            'header header header' 4fr 
+            'sidebar content aside' 11fr
+            'footer footer footer' 2fr
+            / 1fr 3fr 2fr; 
+            gap: 10px;
+           
+           
+           
+           
+                 
+        }
+        .header-item{
+            grid-area: header;
+            background-color: aqua;
+            color: black;
+            text-align: center;
+            
+            padding: 1cm;
+        }
+        .content-item{
+            grid-area: content;
+            background-color: yellow;
+            color: blue;
+            text-align: center;
+        }
+        .sidebar-item{
+            grid-area: sidebar;
+            background-color: burlywood;
+            color: blueviolet;
+            text-align: left;
+
+        }
+        .sidebar-item:hover{
+            background-color: aqua;
+        }
+        .aside-item{
+            grid-area: aside;
+            background-color: blanchedalmond;
+            color: black;
+            text-align: center;
+        }
+        .footer-item{
+            grid-area: footer;
+            background-color: chartreuse;
+            color: red;
+            text-align: left;
+        }
+
+
+    </style>
+
+
+
+
+
+</head>
+<body>
+    <div class="grid-container">
+        <div class="header-item">ยินดีต้อนรับสู่เว็บไซต์ by JO JOE</div>
+        <div class="sidebar-item">เมนู
+            <ul>
+                <li>home</li></li>
+                <li>about</li></li>
+                <li>product</li></li>
+                <li>price</li></li> 
+            </ul>
+        </div>
+        <div class="aside-item">สรุป</div>
+        <div class="content-item">การเรียนทำเว็บไซต์
+            <p>เริ่มจากการเรียนพื้นฐาน</p>
+        </div>
+        <div class="footer-item">สนใจติดต่อ
+            <a href="#"facebook>jj</a>
+        </div>
+    </div>
+</body>
+</html>  
+
+
+
+    
+         
+       
+
+
+
+
+  

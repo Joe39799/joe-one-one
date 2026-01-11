@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid laout จัดการได้ 2 มิติ</title>
+    <link rel="stylesheet" href="test.css">
+    <style>
+        .Grid-container{
+            display: grid;
+            grid-template-rows: 100px 200px 100px;   /*ความกว้างของแถว*/
+            grid-template-columns: 100px 100px 100px ;  /*ความกว้างของคอลัม*/
+            /*grid-template-columns:repeat(3,100px);*/
+           /* grid-template-columns: 100px auto 100px;*/
+        } 
+            
+         
+           
+                       
+        .item{           
+            padding: 10px;               
+            border: 1px solid black;
+            border-radius: 5px;
+            background-color: yellow;
+            color: blue;
+            font-weight: bold;
+            text-align: center;
+        } 
+        #Grid-container{
+            display: grid;
+            grid-template-rows:100px 100px 100px;
+            grid-template-columns:100px 100px 100px;
+
+        }
+        #item{           
+            padding: 10px;               
+            border: 1px solid black;
+            border-radius: 5px;
+            background-color: yellow;
+            color: blue;
+            font-weight: bold;
+            text-align: center;
+        }
+        #item:first-child{
+            background-color: aqua;
+            grid-column-start: 1;
+            grid-column-end: 4 ;
+            /*grid-column:1/4,   เขียนย่อ*/
+        }                        
+        /*#item:last-child{ */
+         /*   background-color: chocolate;    /*เขียนลดรูป  */
+          /*  grid-column: 1/4; */                /*grid-column-start: 1                                                 grid-column-end: 4 ;*/ 
+        /*}                  */
+        /*#item:first-child{
+            grid-column: 1/span 4;              /*คอลัมที่ 1 กินคอลัมไป 4 ส่วน*/
+          /*  grid-row: 1/span 2;               /*แถวที่ 1 กินแถวไป 2 ส่วน*/
+        /*}
+        #item:last-child{
+            grid-column: 2/span 3;              /* เริ่มคอลัม 2 กินไป 3 คอลัม*/
+     /*   }*/
+
+    </style>            
+</head>      
+<body style="height: 3000px;" >
+    <div class="Grid-container">
+        <div class="item">item </div>
+        <div class="item">item </div>
+        <div class="item">item </div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div>
+        <div class="item">item</div> 
+        <div class="item">item</div> 
+      
+    <hr>    
+
+    </div>
+    <div id="Grid-container">
+        <div id="item">item-1</div>
+        <div id="item">item-2</div>
+        <div id="item">item-3</div>
+        <div id="item">item-4</div>
+        <div id="item">item-5</div>
+        <div id="item">item-6</div>
+        <div id="item">item-7</div>
+        <div id="item">item-8</div>
+        <div id="item">item-9</div>
+    </div>   
+</body>
+</html>   
+
+
+
+
+         
+
+
+
+
+
+
+
+
+
+
+
+       
+
+
+
+
+
+
+
+
+
+
+
+ 

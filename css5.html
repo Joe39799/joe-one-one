@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เรียนcssหน้า5</title>
+    <style>
+         
+      
+      
+   
+        a{
+            text-decoration: none; /*ให้ทุกลิ้งไม่มีขีดเส้นใต้*/
+        }
+        a:link{
+            color: rgb(223, 14, 14);   /*ยังไม่ถูกคลิกจะเป็นสีดำ*/
+        
+        }
+        a:visited{
+            color: blue;   /*ถ้าลิ้งใดถูกคลิกจะเปลี่ยนเป็นสีน้ำเงิน*/
+        }
+        a:hover{
+            text-decoration: underline; /*ลิ้งทุกตัวไปชี้แล้วมีขีดเส้นใค้*/
+            background-color: burlywood; /*ชี้แล้วมีสี*/
+            color: red;
+        }
+        a:active{          /*กดคลิกค้างไว้เปลี่ยนสีโชว์*/
+            background-color: yellow;
+            color: brown;
+        }
+       button{
+        background-color: black;
+        color: aliceblue;
+        border: 2px solid red;
+        border-radius: 3px;
+        font-size: x-large;
+      
+       }
+       button:hover{
+        background-color: brown;
+        color: beige;
+       }
+
+    </style>
+</head>
+<body>
+    
+    <a href="#">Home</a>
+    <a href="#">Google</a>
+    <a href="#">Facebook</a>
+    <a href="#">About</a>
+  
+    <hr> 
+   
+    <button>บันทึก</button>
+
+
+
+
+
+
+
+</body>
+</html>

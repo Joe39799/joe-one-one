@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css6</title> 
+
+    <style>   
+        /**li{
+            display:inline-block;  /*ลิ้งอยู่แนวนอน ถ้าใ่blockจจอยู่แนวตั้ง
+        }*/
+        li a{
+            padding-right: 30px; /*<a> ห่าง20pxไปทางขวา*/
+            margin: 40px; ;
+      
+        }
+        a:link{
+            text-decoration: none; /*ไม่ขีดเส้นใต้พวกลิ้ง*/
+        }
+        a:hover{
+            background: red;
+            color: blue;
+            text-decoration: underline;            
+        }
+        a:active{
+            background:yellowgreen ;
+            color: black;
+        }
+        .box{
+            width: 20%;
+            box-sizing: border-box;  /* คอมคำนวนให้*/
+            display:inline-block ; /*inlineไม่ได้เพราะเรากำหนดในbodyเป็นdiv=เป็นแนวตั้ง*/
+            padding: 40px; /*ตัวหนังสือห่างจากกรอบ*/
+            margin: 40px  40px;
+           
+            background-color: bisque;
+            color: blue;
+            
+        }*/
+
+    </style>
+</head>
+<body>
+    <ul>
+        <li><a href="a">Home</a></li>
+        <li><a href="a">Abount</a></li>
+        <li><a href="a">Pagt</a></li>
+        <li><a href="a">Contact</a></li>
+    </ul>
+    <hr>
+    <div class="box">
+        <h1>Title 1</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure aliquid nobis asperiores dicta nisi, nulla voluptates tempora velit fugit nemo.</p>
+    </div>
+
+    <div class="box">
+        <h1>Title 2</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure aliquid nobis asperiores dicta nisi, nulla voluptates tempora velit fugit nemo.</p>
+
+    </div>
+    <div class="box">
+        <h1> Title 3</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Iure aliquid nobis asperiores dicta nisi, nulla voluptates tempora velit fugit nemo.</p>
+    </div>
+    
+    <hr>
+</body>
+</html>

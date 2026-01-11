@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cssเบื้องต้น</title>
+    <style>
+        h1{                     /*  selectorต่างๆ*/
+            color: red;   /*การกำหนดคุณสมบัติใ้ห้text,class,idไว้ก่อน*/
+            font-size: 50px;
+            text-decoration: none; /*การเขียนเส้นข้อความ , underline , overline , line th*/
+            text-align: center;  /*จัดแนวข้อความ  left ,right , justify=กระจายกว้างเท่ากันส่นใหญ่ใช้แทรก p*/
+            border:solid,blue;
+
+              /* การเขียนแบบ internal embed */
+
+        }
+        
+        .title{
+            color: green;
+            font-size: 100px;
+        }
+        #title{
+            color: yellow;
+            font-size: larger;
+        }
+        h1,.title,#title{   /*การกำหนดคุณสมบัติร่วมกันหลายตัว=การยูเนี่ยน*/
+            font-style: italic;  /* =รูปแบบตัวหนังสือ*/ 
+        }
+        *{     /* universal selector=ให้ควบคุมทุกตัว มีผลกับทุกตัวในweb page*/
+            background-color: yellow;
+           
+          
+            font-size: 20px;    /* font-size=ขนาดตัวหนังสือ*/
+            font-weight:  bold;   /*font-weight=ความหนาตัวหนังสือ=bold=หนา*/ 
+            font-family: Tahoma;   /*font-family= รูปแบบตัวหนังสือ หาได้ในgoogl font*/
+        }
+        div{
+            color:rgb(0, 128, 0) ; 
+            background-color: bisque;          /* rgb = red green blue*/
+            font-style: oblique;
+            text-decoration: underline;
+            font-size: large;
+        }
+        p{
+            text-decoration: underline;
+           
+        }
+        .message{
+            color: rgb(15, 1, 1);
+            font-weight: bolder;
+            font-style: oblique;
+            font-size: medium;
+        }
+
+       
+        a{
+            
+            background-color: chartreuse;
+            
+            font-family: 'Courier New', Courier, monospace;/*front-family=ใสได้หลายรูปแบบแล้วแต่บราวเซอร์มีให้*/
+            font-weight: bolder;
+            color: blue;
+             text-decoration: overline;
+            text-align: center;
+        }
+    </style>
+    
+</head>
+<body style="height: 3000px;">
+    <h1 > H1 chalermkiatsubkha</h1> 
+    <p class="message">หลักการทำงาน=...>=Lorem ipsum dolor, sit amet consectetur adipisicing elit. Odio maiores eius culpa enim illum iste distinctio laudantium quis corporis nulla quae deserunt voluptatem veniam officia inventore quia, dolores magnam asperiores?</p>
+    <hr>
+    
+        
+    
+        
+    
+    <h1 >css3</h1>
+    <h2 style="color: aqua;font-weight: bold;font-style: italic;font-size:50px ;text-decoration: underline;"> H2 ทบทวน css</h2>
+    
+    <p style="color:rgb(119, 0, 255) ;font-weight: bolder; font-size: larger;">
+        เรียน css กับก้อง รักสยาม 3วัน              <!--การเขียนแบบ inline = จบในแทรกเลย-->
+    </p>
+    <h1>เฉลืมเกียรติ สืบค้า  โจ โจ้</h1>
+    <p id="title"> 
+        การกำหนดคุณสมบัติร่วมกันหลายตัว
+         Lorem ipsum dolor sit amet consectetur adipisicing elit.Perspiciatis aliquid repellendus molestiae ab beatae facilis dignissimos culpa, blanditiis architecto nostrum voluptas tempora at ullam fuga assumenda sit. Labore, eligendi quibusdam!
+    </p>
+    <hr>
+    <div style="border: 1px solid black ;"width="500px"height="500px">
+        ขนาดตัวหนังสือ  ===                                 
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Voluptatum maxime tempore vitae? Minima deserunt sapiente quasi accusamus velit, unde numquam ab mollitia quia similique suscipit doloremque, aliquam maxime! Laudantium, voluptatum?
+    </div>
+    <hr> 
+    <a href="" >Click  </a>
+     <form action="" >
+        <label for=" ชื่อ"></label>
+        <input type="text"placeholder="ป้อนชื่อของคุณ">
+
+     </form>    
+   
+</body>
+</html>

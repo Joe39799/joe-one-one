@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>การสร้างแบบฟอร์มลงทะเบียน</title>
+                                                   <!-- classใช้ซ้ำได้   id ไม่ซ้ำให้ใช้ของใครของมัน-->
+                                                         <!--h1=หัวข้อ  .a= class   #b= id-->
+     <style>
+        h1{
+            color: red;    
+        }
+        .a{
+            color: blue;
+        }
+        #b{
+            color: green;
+        }
+        .c{
+            color: aqua;
+        }
+        button{
+            background-color: chartreuse;
+        }
+    </style>
+        
+       
+
+    
+
+
+
+
+
+</head>
+
+<body>
+    <h1 align="center">แบบฟอร์มลงทะเบียน</h1>                <!--ค่าเริมต้นจะอยู่ซ้าย  ถ้า aling="centerจะมาอยู่กลางจอ-->
+    <form >         <!--align="center" = ให้อยู่กลาง ไใ่ใส่จะอยู่ซ้าย-->                          <!-- ถ้ามีคำว่า form action =เชือมกับbrackend-->
+        <span>                                               <!--lable=สร้างกล่องเก็บข้อมูล-->
+            <label for="firsname">ชื่อจริง</label> 
+            <input type="text"name="fname" placeholder="โจ้" required>   <!--ใส่ข้อมูลเป็นข้อความ-->
+                                                       <!--การใส่ requiredตามท้าย=ต้องกรอกข้อมูล-->
+                                   <!--แต่ถ้าใส่ readonlyตามท้าย=อ่านค่าได้อย่างเดียวกรอกหรือแก้ข้อมูลไม่ได้-->
+        </span>
+        <span>
+            <label for="lastname">นามสกุล</label>
+            <input type="text" name="lname"placeholder= "ป้อนนามสกุล " required>                      <!--ใส่กำกับช่วยจำก็ได้-->
+        </span>
+      
+        <div>
+            <label for="address">ที่อยู่</label>                         <!--cols=กว้าง rows=สูง-->
+            <textarea name="address"cols="55"  rows="3"></textarea>
+        </div>
+        <span>
+            <label for="date of birth">วันเกิด</label>
+            <input type="date" name="brithday"> 
+           
+        </span>
+          <span>
+            <label for="age">อายุ</label>                     <!--ถ้าใส่valueต่อท้ายเป็นการกำหนดค่าเริ่มต้น-->
+            <input type="number" name="age" min="1" max="100">           <!--เป็นการกำหนดช่วง-->
+        </span>
+        
+       <div>
+            <label for="email">อีเมล</label>
+            <input type="email" name="email" required>           <!--required =ต้องกรอก-->             
+            
+           
+        </div>
+        <div>
+            <label for="tel">เบอร์โทร</label>
+            <input type="tel" name="tel" required> 
+        </div>
+        <span>
+            <label for="color">สีที่ชอบ</label>
+            <input type="color" name="color"> 
+        </span>
+        <span>
+            <label for="range">ช่วงตัวเลข</label>
+            <input type="range" name="range number" min="0" max="10"> <br> <!-- <-br>=ขึ้นบันทัดใหม่-->
+        </span>
+        <div>
+            <label for="education">ระดับการศึกษา</label>
+            <select name="edu" id="">                              <!--โดยมีดร็อปดาวให้กดหา-->
+                                       <!--select=ให้เลือก จึงตามด้วย option ข้อให้เลือกแบบได้ข้อเดียว-->
+                <option value="ประถมศึกษา" selected>ประถมศึกษา</option>
+                                                         <!--การมี selected=กำหนดค่าเริ่มต้นใหัก่อน-->
+                <option value="มัธยมศึกษา">มัธยมศึกษา1</option>
+                <option value="ปริญญาตรี">ปริญญาตรีมข</option>
+            </select>  
+         </div>      
+        <div>
+            <label for="gender">เพศ</label>                           <!--radio=เลือกได้แค่1ข้อ-->
+            <input type="radio" name="gender"> เพศชาย
+            <input type="radio" name="gender"> เพศหญิง
+            <input type="radio" name="gender"> กำหนดเอง
+                                      <!--genderในinputต้องใส่เหมือนกันเพื่อจัดกลุ่มเดียวกันแล้วเลือกได้แค่1-->
+                                                       <!--ถ้าไม่ใส่หรือใส่ไม่เหมือนกันจะติ๊กได้ทุกข้อ   -->
+        </div>
+
+        <div>                                               <!-- checkbox = เลือกได้มากกว่า1ข้อ-->
+            <label for="lastname">สิ่งที่ชอบ</label>
+            <input type="checkbox" name="fav">เขียนเว็บ                       <!--fav=ความชอบ-->
+            <input type="checkbox" name="fav">ทำเกมส์
+            <input type="checkbox" name="fav">ภาพ3มิติ
+            <input type="checkbox" name="fav">ซ่อมคอม
+            <input type="checkbox" name="fav">อื่นๆ
+        </div>
+        <div>
+                                                                         <!--submitสร้างปุ่ม-->
+            <button type="submit " >บันทึกข้อมูล</button>
+            <button type="reset">ล้างข้อมูล</button>
+        </div>
+    <h6 class="a" id="a">chaleamkeat</h6>               <!-- class ใช้ซ้าได้  id ห้ามซ้ำ-->
+    <h6 class="a">chaleamkeat</h6>
+    <h6 class="b" id="b">chaleamkeat</h6>
+    <h6 class="b" id="c">chaleamkeat</h6>
+    <div class="a">
+        subkha
+    </div>
+
+    
+    <span class="c">
+        chaleamkeat subkha
+    </span>
+     
+    </form>
+   <hr>
+
+
+    <h1 align="center">ใบสมัครงาน</h1>
+    <form >
+        <table > 
+            <div>
+               <label for="firsname">ชื่อจริง:</label>
+               <input type=" text"name="fname" required >
+            </div>
+            <div>
+                <label for="nicename">ชื่อเล่น</label>
+                <input type="text"name="nicename">
+            </div>
+
+
+
+            <div>
+                <label for="lastname">นามสกุล:</label>
+                <input type="text"name="lname" required>
+            </div>
+            <div>
+                <label for="address">ที่อยู่:</label>
+                <textarea name="address" cols="30" rows="2"></textarea>
+            </div>
+            <div>
+               <label for="birthdate">วันเกิด:</label>
+               <input type="date"name="birthdate">
+            </div>
+            <tr>
+                <td>
+                    <div>
+                        <label for="education">ระดับการศึกษา</label>
+                        <select name="edu" id="">
+                            <option value="ประถมศึกษา"selected>ประถมศึกษา</option>
+                            <option value="มัธยมศึกษา">มัธยมศึกษา</option>
+                            <option value="ปริญญาตรี">ปริญญาตรี</option>
+                        </select>
+                    </div>
+
+                </td>
+
+            </tr>
+            <tr>
+                <td>
+                   <div>
+                       <label for="gender">เพศ</label>
+                       <input type="radio" name="gender">เพศชาย
+                       <input type="radio" name="gender">เพศหญิง
+                       <input type="radio" name="gender">กำหนดเอง
+                   </div> 
+                </td>
+            </tr> 
+            <tr>
+                <td>
+                    <div>
+                        <label for="skill">ความถนัด</label>
+                        <input type="checkbox"name="fav">เขียนเว็บ
+                        <input type="checkbox"name="fav">ทำเกมส์
+                        <input type="checkbox"name="fav">ภาพ3มิติ
+                        <input type="checkboxn"name="fav">ซ่อมคอม
+                        <input type="checkbox"name="fav">อื่นๆ
+                    </div>
+                </td>
+            </tr> 
+            <hr >    
+            <tr>
+                <td colspan="2">           
+                   
+                    <button type="submit">บันทึกข้อมูล</button>
+                      
+          
+                    <button type="reset">ล้างข้อมูล</button>
+                </td>    
+             </tr> 
+           
+             
+          
+          
+
+        </table>
+    </form>
+    <hr>
+    <h1 align="center">ใบกรอกคำร้อง</h1>
+    <form>
+        <div class="form-group">
+            <label for="firsname">ชื่อจริง:</label>
+            <input type="text" name="fname"placeholder="ป้อนชื่อของคุณ(ก-ฮ)"required>
+        </div>
+        <div class="form-group">
+            <label for="lastname">นามสกุล:</label>
+            <input type="text"name="lname" required>
+        </div>
+        <div class="form-group">
+            <label for="address">ที่อยู่</label>
+            <textarea name="address" rows="2"></textarea>
+        </div>
+        <div class="form-group">
+            <label for="birthdate">วันเกิด</label>
+            <input type="date"name="birthdate">
+        </div>
+        <div align="center">
+            <button type="submit">ส่งข้อมูล</button>
+
+        </div>
+
+    </form>
+    <hr>
+</body>
+</html>  
+
+
+
+
+
+
+
+   

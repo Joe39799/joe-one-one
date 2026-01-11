@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เรียน cssหน้า2</title>
+    <style>
+        div{           /*สร้างกล่อง*/
+            width: 100px;
+            height: 100px;
+        }
+        .box-1{
+            background-color: green;    /* รูปแบบ 1.เส้นขอบ 2.ขนาด 3.สี*/
+            border: 5px solid black; /* border=เส้นขอบ solid=เส้นทึบ*/
+            border-top-right-radius:15px ; /* เส้นบน-เส้นขวา มีโค้ง 15px*/
+
+        }
+        .box-2{
+            background-color: yellow;
+            border-style:none ;               /*dashed=เส้นปะ >>>>>>*/
+            border-radius: 10px 20px 30px 40px; /*เส้นปะโค้งซ้าย,ขวา(บน)=วงตามเข็มนาฬิกา*/
+        }
+        .box-3 {
+            background-color: pink;
+            border: 30px blue;        /* dotted=เส้นจุด.>> ทุกเส้นยกเว้นบนตามข้อล่าง*/
+            border-top-color:red ; 
+           border-bottom-color:yellow ;
+            border-style:double ;      /* double = เส้นคู่  */
+           
+        }  
+        .box-4{
+            background-color: blue;
+            border-top-color: black;                /*  บน*/
+            border-left-color:red ;                 /* ซ้าย*/
+            border-bottom-color:yellow ;            /*  ล่าง*/
+            border-right-color:rebeccapurple ;      /*  ขวา*/
+            border-style:solid ;                    /*  เส้นทึบ.>>>>>>>*/
+            border-radius: 5px;
+            border-top-width: 20px; 
+            border-left-width: 10px;
+            border-bottom-width:40px ;
+            border-right-width:10px ;
+        }
+        .box-5{     /* เขียนรูปแบบนีัแยกเป็นข้อๆไป*/
+            background-color: green;
+            border-style:solid ;
+            border-color: red;
+          
+            border-width: 20px; /* รบุเป็นค่าคงที่ได้*/
+            border-radius:50% ;
+        }
+        .box-6{
+            background-color: chartreuse;
+            border-style:dashed ;
+            border-color:black ;
+             border-right-width: 2px;
+            border-top-width:5px ;      /* ด้านซ้าย= ค่าเริ่มต้น*/
+            border-left-width:  10px; 
+            border-bottom-width:15px ;
+           
+        }    
+        .box-7{
+            border-top-style: dotted;
+            border-top-color: black;
+            border-left-style:dashed ;
+            border-left-color:yellowgreen ;
+            border-bottom-style:dotted ;
+            border-bottom-color:red ;
+            border-right-style:double ;
+            border-right-color:blue ;
+            border-width: 5px;
+           
+            background-color: rgb(136, 255, 0);
+           
+
+
+            width: 150px;                 /* ค่าตั้งไว้ว่าจะทำ*/
+            height: 150px;
+
+            max-width: 200px;      /* ค่ากำหนด 200 ทำจริง 150=ทำได้ แสดงผล 150 <200*/
+            max-height: 200px;          /* ค่ากำหนด 200 ทำจริง= 150 ทำได้ 150<200 */
+                                            
+           /* min-width: 200px;*/        /* ไปกำหนดค่าตำ่สุดเท่านี้ ผลแสดงจึงแสดงค่าต่ำ่สุด*/
+           /* min-height: 200px;*/
+                                   
+        }
+      
+        img{
+            width: 50%;
+            height: 50;
+              border-style:dashed ;
+            border-color:black ;
+            border-top-width:5px ;
+            border-left-width:  10px; 
+            border-bottom-width:15px ;
+           
+        }
+        button{
+                width: 3cm;
+                height: 1.5cm;
+               background-color: blanchedalmond;
+               border-radius: 1cm;
+               border-style:dotted ;
+               border-color:yellowgreen ;               
+               
+        }
+      
+        
+        
+        
+        
+
+    </style>
+</head>
+<body>
+    <div class="box-1">joe-1</div>
+    <hr>
+    <div class="box-2">joe-2</div>
+    <hr>
+    <div class="box-3">joe-3</div>
+    <hr>
+    <div class="box-4">joe-4</div>
+    <hr>
+    <div class="box-5">jjoe-5</div>
+    <hr>
+    <div class="box-6">joe-6</div>
+    <hr>
+    <div class="box-7">jjoe-7</div>
+    <div></div>
+    <img src="data:image/jpeg;base64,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">
+    <button>OK</button>
+</body>
+</html>

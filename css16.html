@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advance selector</title>
+    <style>
+        p{
+            background-color: bisque;       /* p ทุกตัว */
+        }
+        div p{
+            background-color: aqua;         /* เฉพาะ  p ใน div= descendant selector */
+        }
+        div>p{
+            background-color: blueviolet;    /*pเฉพาะลูกเท่านั้น = child selector  */
+        }
+        ul p{
+            background-color: brown;    /* ตัวหลานเขียนได้ 2 แบบ 1. p ใน ul  */
+        }
+
+        li>p{ 
+            background-color: yellow;     /*  แบบ 2. p ลูก li โดยตรง = chlid serector*/
+        } 
+
+        
+        a{
+            background-color: burlywood;   /* a ทุกตัว  */
+        }
+        a[target="_blank"]{              /* กำหนดแบบ style by attribute tartet.. */
+            background-color: aqua;
+            color: yellow;
+        }
+        a[target="_self"]{
+            background-color: blueviolet;
+            color:white
+        }
+                                /* special attribute*/
+        input{                         /*กำหนดค่าได้มากกว่า 2 attribute โดยใช้  , */
+            background-color: blanchedalmond;
+        }
+        input[type="text"], input[type="address"]{
+            width: 400px;
+            height: 20px;
+            margin-bottom: 20px;
+        }
+        input[type="submit"]{
+            background-color: chartreuse;
+            color: blue;
+            border-radius: 10px;
+        }
+        li{
+            padding: 5px;
+            margin: 3px;
+            list-style: none;
+        }
+        li:first-child{                            /* ลูกตัวแรก*/
+            background-color: aqua;
+        }
+        li:last-child{                             /* ลูกตัวสุดท้าย*/
+            background-color: blue;
+        }
+        li:nth-child(2){                           /* ลูกตัวที่2 นับจากบน*/
+            background-color: blueviolet;
+        }
+      
+        li:nth-child(2n+10){                    /* ในทุกๆ2บันทัดที่เริ่มจากบันทัดที่10*/
+            background-color: rosybrown;     /* ถ้า 2n เฉยๆ จะเริ่มจากบันทัด2*/
+        }
+        li:nth-child(odd){ 
+            color: red;                     /* บันทัดที่เป็นเลขคี่*/
+            text-align: center;               
+        }
+        li:nth-child(even){                    /*บันทัดที่เป็นเลขคู๋*/
+            color:blue;
+        }
+          li:nth-last-child(2){                     /* ลูกตัวที่2 นับจากล่าง*/
+            background-color: brown;
+        }
+
+
+    </style>
+
+</head>
+<body>
+    <div>
+        <p> เป็น p ลูกdiv    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Neque, non numquam quo alias molestias nobis tempora exercitationem. Dolorem, nostrum exercitationem libero harum accusantium, sint rerum laboriosam alias quam corrupti dolores!</p>
+        <ul>
+            <li><p>  ลูก U หลาน div   item 1 </p></li>
+            <li><p>  ลูก U หลาน div  item 2 </p></li>
+            <li><p>  ลูก U หลาน div  item 3 </p></li>
+        </ul>
+        <p>การเรียนทำเว็บไซต์  = p ลูกอีกตัว </p>
+    </div>
+    <p>    p  เพื่อนบ้าน   การจัดแบบระบุพื้นที่และการเรียนทำหน้าweb</p>
+
+    <a href="#"target="_blank">google</a>
+    <a href="#"target="_self">youtube</a>
+    <a href="#"target="">facekbook</a> 
+    <hr>
+    <form>
+        <input type="text"placeholder="ป้อนชื่อของคุณ">
+        <input type="address"placeholder="ป้อนที่อยู่">
+        <input type="submit"value="บันทึก">
+
+    </form>
+    <ul>
+        <li>item 1</li>
+        <li>item 2</li>
+        <li>item 3</li>
+        <li>item 4</li>
+        <li>item 5</li>
+        <li>item 6</li>
+        <li>item 7</li>
+        <li>item 8</li>
+        <li>item 9</li>
+        <li>item 10</li>
+        <li>item 11</li>
+        <li>item 12</li>
+        <li>item 13</li>
+        <li>item 14</li>
+        <li>item 15</li>
+        <li>item 16</li>
+        <li>item 17</li>
+        <li>item 18</li>
+        <li>item 19</li>
+        <li>item 20</li>
+        <li>item 21</li>
+    </ul>
+
+
+
+
+
+
+
+</body>
+</html>
+
+ 
+
+
+
+    
+         
+       
+
+
+
+
+  

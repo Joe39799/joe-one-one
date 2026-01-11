@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>การสร้างตัวแปรร่วมใน css</title>
+    <style>
+       :root{
+           --box:5px double rgb(0, 255, 170);
+           --theme-colr:rgb(0, 140, 255);      /*theme-color , tex-show , space =เป็นตัวแปรร่วมที่เราตั้ง*/
+           --tex-show :blue;     /* เราต้องการแก้อะไร มาแก้ที่ root =ใช้ได้ทุก box*/
+           --space:10px;
+           --font: italic;
+            
+       }
+       .box-1{
+        border: var(--box);
+        background-color: var(--theme-colr);     /* ดึงตัวแปรร่วมมาใช้*/
+        margin: var(--space);
+        font-style: var(--font);
+       
+          
+       }
+       .box-2{
+        border: var(--box);
+        color: var(--tex-show);
+        margin: var(--space);
+        font-style: var(--font);
+        background-color: blanchedalmond; /*สีเราไม่ใช้ร่วม*/
+       }
+       .box-3{
+        border: var(--box);
+        background-color: var(--theme-colr);    /* ดึงตัวแปรร่วมมาใช้*/
+        margin: var(--space);
+        font-style: var(--font);
+       }
+
+      /* body{
+        background-color: grey;     /* body = หน้าจอทั้งหมดของเรา ไม่ใส่มีค่าเริ่มต้น ขาว*/
+      /* }*/
+       
+
+      
+
+
+
+    </style>
+</head>
+<body>
+    
+</body>
+    <div class="box-1">
+        <h3>heading1</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat, nesciunt perferendis! Et iusto assumenda ut possimus tempora tenetur numquam nam, cum magnam, ipsa doloremque accusantium enim, rerum consequatur quos atque.</p>
+    </div>
+     <div class="box-2">
+        <h3>heading2</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat, nesciunt perferendis! Et iusto assumenda ut possimus tempora tenetur numquam nam, cum magnam, ipsa doloremque accusantium enim, rerum consequatur quos atque.</p>
+    </div>
+     <div class="box-3">
+        <h3>heading3</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat, nesciunt perferendis! Et iusto assumenda ut possimus tempora tenetur numquam nam, cum magnam, ipsa doloremque accusantium enim, rerum consequatur quos atque.</p>
+    </div>
+    <hr>
+
+    
+    
+       
+   
+</html>
+    
+ 
+
+
+
+
+
+    
+         
+       
+
+
+
+
+  

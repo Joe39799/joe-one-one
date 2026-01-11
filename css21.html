@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>animation</title>
+    <style>
+        body{
+            background-color: grey;
+        }
+        .box-1{
+            background-color: white;
+            text-align: center;
+            width: 100px;
+            height: 100px;
+            animation-name: animate1;         /*สร้างชื่อ animation= animate1*/
+            animation-duration:6s ;         /*  เวลาในการเล่น*/
+            animation-iteration-count:6 ;  /* จำนวนรอบที่ให้เล่น  ถ้าใส่ค่า infinite=เล่นไม่เลิก*/
+            animation-direction: alternate;     /* ทิศทางการเล่น*/
+            animation-timing-function: ease-in;     /* รูปแบบการเล่น*/
+        }
+        .box-2{
+            background-color: white;
+            text-align: center;
+            width: 100px;
+            height: 100px;
+            margin-top: 5px;
+            position: relative;
+             animation-name: animate2; 
+            animation-duration: 8s;
+            animation-iteration-count:3 ;
+           
+        }
+
+            
+         
+        @keyframes animate1{                /* เล่น โดย  keyframes  =*/
+            from{
+                width: 100px;
+            }
+            to{
+                width: 400px;
+            }
+            50%{
+                background-color: aqua;
+            }
+            100%{
+                background-color: blue;
+            }
+        }
+        @keyframes animate2{ 
+            0%{
+                top: 0;
+                left: 0;
+                transform:rotate(0deg);
+            }
+            25%{
+                top: 0;
+                left: 400px;
+                transform: rotate(90deg);
+                background-color: yellow;
+            }
+            50%{
+                top: 400px; 
+                left: 0px;
+                transform: rotate(180deg);
+                background-color: orange;
+            }
+            75%{
+                top: 400px;
+                left: 400px;
+                transform: rotate(270deg);
+                background-color:red ;
+            }
+            100%{
+                top: 0px;
+                left: 0px;
+                transform: rotate(360deg);
+            }
+        }
+
+
+
+
+    </style>
+</head>
+<body>
+    <div class="box-1">JJJ</div>
+    <div class="box-2">joe</div>
+    
+</body>
+</html>
+
+
+
+
+
+
+    
+         
+       
+
+
+
+
+  

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>การเปลี่ยนค่าแปรงร่าง transition</title>
+    <style>
+        body{                               /* กำหนดรูปแบบหน้าจอหลัก*/
+            background-color: grey;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+ 
+            height: 100vh;
+        }  
+        .box{                               /* กำหนดรูปแบบกล่อง*/
+            background-color: yellow;   /* ค่าแรกของกล่อง*/
+            width: 100px;
+            height: 100px;
+            border: 2px solid black;
+            margin: 100px;
+           /* transition-property:background-color;
+            transition-duration:3s ;                /* เปลี่ยนแปรงค่าสีใน 3s*/
+            /*transition-timing-function:ease-in ;   /*รูแบบการเปลี่ยน(เป็นเส้นกราฟ linear*/
+           /* transition-delay:3s ;                   /*เวลาหน่วงก่อนเปลี่ยนค่าสี*/
+            /*transition-width: 3s;*/
+           /* transition:background-color,width 3s,border-radius 3s ease-in 3s ; /* เขียนแบบบันทัดเดียว*/
+            transition: all 3s ease-in;     /*4 trans= เขียนเหลือแค่นี้จบ */            
+        }
+        .box:hover{                      
+            background-color: red;
+            width: 300px;
+            border-radius:50% ;
+            color: blue;
+            border: 4px dotted yellowgreen;
+        }
+      
+
+       
+
+
+
+    </style>
+
+</head>
+<body>
+    <div class="box">
+        <h2>joe</h2>
+    </div>
+</body>
+
+
+</html>
+
+
+
+
+
+
+    
+         
+       
+
+
+
+
+  

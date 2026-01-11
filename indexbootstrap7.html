@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เรียน bootstrap7 การสร้าง form</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"rel="stylesheet">
+     
+</head>
+<body style="height: 4500px;"> 
+    <div class="container" style="margin-top: 20px;">   <!--การสร้างหมายเลข-->
+        <nav>                                           <!--pagination=การแบ่งหน้าเว็บ-->
+            <ul class="pagination ">    <!--ขนาดมี sm=เล็ก   ,me   ,  lg=ใหญ่-->
+                <li class="page-item">
+                    <a href="#" class="page-link">หน้าแรก</a>
+                </li>
+                <li class="page-item">
+                    <a href="#" class="page-link">1</a>
+                </li>
+                <li class="page-item">
+                    <a href="#" class="page-link">2</a>
+                </li>
+                <li class="page-item">
+                    <a href="#" class="page-link">3</a>
+                </li>
+                  <li class="page-item">
+                    <a href="#" class="page-link">ถัดไป</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+     <div class="container" style="margin-top: 20px;">   <!--การสร้างหมายเลข-->
+        <nav>                                           <!--pagination=การแบ่งหน้าเว็บ-->
+            <ul class="pagination pagination-lg">    <!--ขนาดมี sm=เล็ก   ,me   ,  lg=ใหญ่-->
+                <li class="page-item">
+                    <a href="#" class="page-link"></a>
+                        <span>&laquo;</span>       <!--ลูกศรชี้ไปซ้าย = l -->
+                </li>
+                <li class="page-item">
+                    <a href="#" class="page-link">1</a>
+                </li>
+                <li class="page-item">
+                    <a href="#" class="page-link">2</a>
+                </li>
+                <li class="page-item">
+                    <a href="#" class="page-link">3</a>
+                </li>
+                  <li class="page-item">
+                    <a href="#" class="page-link"></a>
+                        <span>&raquo;</span>              <!--ลูกศรชี้ไปขวา = r -->
+                </li>
+            </ul>
+        </nav>
+    </div>
+     <div class="container" style="margin-top: 20px;">   <!--การวางตำแหน่ง pagination-->
+        <nav>
+            <ul class="pagination justify-content-center">    <!--มีstart ,center ,end-->
+                <li class="page-item disabled">         <!--disabled  ปิดหน้า ก่อนหน้าไม่ให้คลิ๊ก-->
+                    <a href="#" class="page-link">หน้าแรก</a>
+                </li>
+                <li class="page-item active">               <!--หน้าที่มีการใช้งานอยู่-->
+                    <a href="#" class="page-link">1</a>
+                </li>
+                <li class="page-item ">
+                    <a href="#" class="page-link">2</a>
+                </li>
+                <li class="page-item">
+                    <a href="#" class="page-link">3</a>
+                </li>
+                  <li class="page-item disabled">           <!--ไม่มีหน้าถัดไป = กดไม่ได้-->
+                    <a href="#" class="page-link">ถัดไป</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+    <hr>
+    <div class="container" style="margin-top: 20px;"> 
+        <!--text field-->
+        <form>
+            <div>
+                <label for "name">ชื่อ</label>
+                <input type="text" placeholder="กรุณาป้อนชื่อ">
+            </div>
+            <div>
+                <label for "email">อีเมล</label>
+                <input type="email" placeholder="กรุณาป้อนอีเมล">
+            </div>
+           <div>
+                <label for "password">รหัสผ่าน</label>
+                <input type="password" placeholder="กรุณาป้อนรหัสผ่าน">
+            </div>
+                    <!-- select -->
+            <div>
+                <label for "job">อาชีพ</label>
+                <select name="job" id="">
+                    <option>programmer</option>
+                    <option>animation</option>
+                    <option>ai</option>
+                    <option>game</option>
+                </select>
+            </div>
+            <div>
+                <label for="">ที่อยู่</label>
+                <textarea name=""id="" cols="30" rows="5"></textarea>
+            </div>
+            <div>
+                <label for="">เอกสาร</label>
+                <input type="file" name=""id="">
+            </div>
+                    <!-- i range -->
+            <div>
+                <label for=""> ประสบการณ์ทำงาน</label>
+                
+                <input type="range" min="0" max="5" value="2"> <!-- เริ่ม 0 ถึง 5 ค่าเริ่มต้น-->
+            </div>
+                   <!-- submit-->
+            <div>
+                <input type="submit"name=""id=""value="บันทึกข้อมูล">
+
+            </div> 
+       
+        </form> 
+        <br>  
+                    <!--form check-->
+        
+        <form>
+            <div>
+                <input type="text" placeholder="กรุณาป้อนชื่อ">
+                <input type="password" placeholder="กรุณาป้อนรหัสผ่าน">
+            </div>
+            <div>
+                <label>
+                    <input type="checkbox"name=""id="">ตกลงยอมรับเงื่อนไข
+                </label>
+               
+            </div>
+            <button>ส่งข้อมูล</button>
+        </form> 
+        <br>
+               <!-- validation = การเช็ความถูกต้อง--> 
+        <div>
+            <label for "name">ชื่อ</label>
+            <input type="text" placeholder="กรุณาป้อนชื่อ">
+        </div>
+        <div>
+            <label for "email">อีเมล</label>
+            <input type="email" placeholder="กรุณาป้อนอีเมล">
+        </div>
+        <div>
+            <label for "password">รหัสผ่าน</label>
+            <input type="password" placeholder="กรุณาป้อนรหัสผ่าน">
+        </div>
+
+        
+                 <!-- ชุดบน ไม่ได้ใช้ bootstrap-->
+
+        <hr>  
+         การสร้าง form แบบ bootstrap
+        <hr>
+        <form>
+            <div class="bg-warning mb-3">
+                <label for "name" class="form-lable ">ชื่อ-นามสกุล</label>
+                <input type="text" placeholder="กรุณาป้อนชื่อ-นามสกุล" class="form-control">
+            </div>
+            <div class="mb-3">
+                <label for="number class=form-lable">ป้อนเบอร์โทร</label>
+                <input type="tel"placeholder="ป้อนเบอร์โทรที่ติดต่อ" class="form-control">
+            </div>
+            <div class="mb-3">   <!-- mb-3 = margin-buttom 3 px-->
+                <label for "email" class="form-lable">อีเมล</label>
+                <input type="email" placeholder="กรุณาป้อนอีเมล" class="form-control">
+            </div>
+            <div class="mb-3">
+                <label for "password" class="form-lable">รหัสผ่าน</label>
+                <input type="password" placeholder="กรุณาป้อนรหัสผ่าน" class="form-control">
+            </div>
+            <div class="mb-3">
+                <label for="address" class="form-lable">ที่อยู่</label>
+                <textarea  class="form-control ">ที่อยู่ที่ติดต่อ</textarea>
+            </div>
+                    <!-- select -->
+
+            <div class="mb-3">
+                <label for="job" class="form-lable">อาชีพ</label>
+                <select name="job" id="" class="form-select" >
+                    <option>programmer</option>
+                    <option>animation</option>
+                    <option>ai</option>
+                    <option>game</option>
+                </select>    
+            </div>
+                     <!-- textarea = รับข้อความมากกว่า 1บันทัด-->
+            <div class="mb-3">
+                <label for="" class="form-lable ">ที่อยู่</label>
+                <textarea name=""id= "" cols="30" rows="5"  class="form-control bg-warning">ที่อยู่ที่ติดต่อ</textarea>
+            </div>
+            <div>
+                <label  class="form-lable">เอกสาร</label>
+                <input type="file"  class="form-control">
+            </div>
+                      <!-- i range -->
+            <div class="mb-3">
+                <label for="" class="form-range">ประสบการณ์ทำงาน </label>
+                <input type="range" min="0" max="5" value="0" class="form-control"> <!-- เริ่ม 0 ถึง 5 ค่าเริ่มต้น-->
+            </div>    
+                        <!-- submit-->
+            <div class="mb-3">               
+                <input type="submit"name=""id=""value="บันทึกข้อมูล" class="btn btn-primary">
+            </div> 
+        </form>   
+                 <!--form check-->
+        <form>
+            <div>
+                <label for "name">ชื่อ</label>
+                <input type="text" placeholder="กรุณาป้อนชื่อ" class="form-control">
+                <input type="password" placeholder="กรุณาป้อนรหัสผ่าน" class="form-control">
+            </div>
+            <div class="form-check">
+                <label>
+                    <input type="checkbox"name="" class="form-check-input" >ตกลงยอมรับเงื่อนไข
+                </label>
+            </div>
+            <button class="btn btn-warning">ส่งข้อมูล</button>
+        </form> 
+
+        <br> 
+
+                   <!-- validation = การเช็ความถูกต้อง   มีการแจ้งเตือน  ใช้กับ backend เยอะ--> 
+        <div>
+            <label for "name" class="form-lable">ชื่อ</label>
+            <input type="text" placeholder="กรุณาป้อนชื่อ" class="form-control is-valid">
+        </div>
+        <div class="mb-3">
+            <label for "email" class="form-lable">อีเมล</label>
+            <input type="email" placeholder="กรุณาป้อนอีเมล" class="form-control is-valid">
+        </div>
+        <div>
+            <label for "password" class="form-lable">รหัสผ่าน </label>
+            <input type="password" placeholder="กรุณาป้อนรหัสผ่าน" class="form-control is-invalid">
+            <div class="invalid-feedback"> ป้อนรหัสไม่ถูกต้อง</div>
+        </div> 
+    </div>   
+     <hr>
+     <div class="container">
+        <div class="row g-3">
+            <div class="col md-6 ">
+                <h1  class="mb-3 text-center">แบบฟอร์มสมัครเรียน</h1>
+                <form>
+                   
+                        <div class="col md-6 mb-3">
+                            <label for="name" class="form-lable">ชื่อ</label>
+                            <input type="text" placeholder="กรุณาป้อนชื่อ-นามสกุล" class="form-control " required>
+                         </div>
+                        <div class="col md-6 mb-3">
+                            <label for="tel" class="form-lable">เบอร์โทร</label>
+                            <input type="tel" placeholder="กรุณาป้อนเบอร์โทร" class="form-control" required>
+                        </div>
+                        <div class="col md-8 mb-3">
+                            <label for="email" class="form-lable">อีเมล</label>
+                            <input type="email" placeholder="ป้อนอีเมล" class="form-control" required > 
+                        </div>
+                        <div class="col md-6 mb-3">
+                            <label for="address" class="form-lable">ที่อยู่</label>
+                            <textarea placeholder="ที่อยู่ที่ติดต่อ" col="20" role="40" class="form-control" required></textarea>
+                        </div>
+                        <div class="col md-4 mb-3">
+                            <label class="form-lable">การศึกษา</label>
+                            <select class="form-select" required> 
+                                <!--<option value="">เลือกระดับการศึกษา</option>-->
+                                <option value="กำลังสึกษาชั้น ม.6" selected>กำลังสึกษาชั้น ม.6</option> 
+                                <option value="จบการศึกษาชั้น ม.6">จบการศึกษาชั้น ม.6</option>
+                            </select>
+                            
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-lable">สาขาที่สนใจ</label>
+                            <input type="radio" name="สาขา" >it
+                            <input type="radio" name="สาขา">cis
+                            <input type="radio"name ="สาขา">gis
+                            <input type="radio"name ="สาขา">ai
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-check-inline">ทักษะพิเศษ</label>
+                            <input type="checkbox" class="form-check-input">ทำเกมส์
+                            <input type="checkbox" class="form-check-input"> เขียนเว็บ
+                            <input type="checkbox" class="form-check-input">ซ่อมคอม
+                            <input type="checkbox" class="form-check-input">อื่นๆ
+                        </div>
+                        <input type="submit" class="btn btn-success"value="บันทึกข้อมูล"> 
+                        <input type="reset" class="btn btn-warning" value="ล้างข้อมูล">
+
+                    </div>    
+                </form>
+            </div>
+        </div>
+     </div>
+<hr>         การสร้างฟอร์มแบบสมัครเรียน
+    <div class="container my-5">
+        <h2 class="text-center mb-4">แบบฟอร์มสมัครเรียนระดับปริญญาตรี</h2>
+    </div>
+    <form>      <!--ข้อมูลส่วนตัว-->
+        <div class="card mb-4">
+            <div class="card-hrad fw-bold">ข้อมูลส่วนตัว</div>
+        </div>
+        <div class="card-body">
+            <div class="row mb-3">
+                <div class="col md-2 mb-3">
+                    <label class="form-lable">คำนำหน้า</label>
+                    <select class="form-select">
+                        <option>นาย</option>
+                        <option>นางสาว</option>
+                    </select>
+                </div>
+                <div class="col md-5 mb-3">
+                    <label class="form-lable">ชื่อ-นามสกุล</label>
+                    <input type="text" placeholder="กรุณาป้อนชื่อ-นามสกุล" class="form-control" required>
+                </div>
+            <div class="row mb-3">
+                <div class="col md-4 mb-3">
+                    <label class="form-lable">เลขบัตรประชาชน</label>
+                    <input type="text" placeholder="ป้อนเลขบัตรประชาชน" class="form-control" required>
+                </div>
+                <div class="col md-3 mb-3">
+                    <label class="form-lable">วันเกิด</label>
+                    <input type="date" placeholder="ป้อนวัน/เดือน/ปี" class="form-control" required>
+                </div>
+                <div class="col md-3 mb-3">
+                    <label class="form-lable">เพศ</label><br>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="gender">
+                        <label class="form-check-lable">ชาย</label>
+                        
+                    </div>
+                    <div class="form-check form-check-inline">
+                        <input class="form-check-input" type="radio" name="gender">
+                        <label class="form-check-lable">หญิง</label>
+                        
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <div class="card md-4 ">   <!--ข้อมูลติดต่อ-->
+            <div class="card-header">ข้อมูลติดต่อ</div>
+            <div class="card-body ">
+                <div class="row mb-3">
+                    <div class="col md-6  md-3">
+                        <label class="form-lable">เบอร์โทร</label>
+                        <input type="tel" placeholder="ป้อนเบอร์โทร" class="form-control" required>
+                    </div>
+                    <div class="col md-6">
+                        <label class="form-lable">อีเมล</label>
+                        <input type="email" placeholder="ป้อนอีเมล" class="form-control" required>
+                    </div>
+                    <div class="col-12 mb-3">
+                        <label class="form-control">ที่อยู่</label>
+                        <textarea class="form-control" rows="3" >ที่อยู่ปัจจุบัน</textarea>
+                    </div>
+                </div>
+            </div>
+            <div class="card mb-4">   <!--ข้อมูลการสมัครเรียน-->
+                <div class="card-header">ข้อมูลการสมัครเรียน</div>
+                <div class="card-body">
+                    <div class="mb-3">
+                        <label class="form-lable">คณะที่ต้องการสมัคร</label>
+                        <select class="form-select">
+                            <option >คณะวิทยาการคอม</option>
+                            <option >คณะวิศวะกรรรม</option>
+                            <option >คณะวิทยาศาสตร์</option>
+                            <option >คณะเทคโนโลยี่</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-lable">สาขาที่สนใจสมัคร</label>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="checkbox">
+                            <label class="form-check-lable">cis</label>
+                        </div>
+                         <div class="form-check-inline">
+                            <input class="form-check-input" type="checkbox">
+                            <label class="form-check-lable">it</label>
+                        </div>
+                         <div class="form-check-inline">
+                            <input class="form-check-input" type="checkbox">
+                            <label class="form-check-lable">ai</label>
+                        </div>
+                         <div class="form-check-inline">
+                            <input class="form-check-input" type="checkbox">
+                            <label class="form-check-lable">gis</label>
+                        </div>
+                         <div class="form-check-inline">
+                            <input class="form-check-input" type="checkbox">
+                            <label class="form-check-lable">ไซเบอร์</label>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-lable">แนบเอกสาร</label>
+                        <input type="file" class="form-control" required>
+                    </div>
+                </div>
+            </div>
+            <div class="form-check mb-3">  <!--การยืนยัน-->
+               
+                <label class="form-check-lable">ข้าพเจ้าขอยืนยันว่าข้อมูลถูกต้อง</label>
+                <input class="form-check-input" type="checkbox" required>
+            </div>
+            <div class="mb-3 text-center">
+                <button type="submit" class="btn btn-primary">ส่งใบสมัคร</button>
+                <button type="reset" class="btn btn-warning">ล้างข้อมูล</button>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-control">รหัสผ่าน</label>
+                <input type="password" placeholder="ป้อนรหัสผ่าน" class="form-control border-success is-valid">
+                <input type="password" placeholder="ป้อนรหัสผ่าน" class="form-control border-danger is-invalid">
+                <div class="valid-feedback my-3  ">รหัสผ่านถูกต้องเข้าระบบได้</div>
+                <div class="invalid-feedback my-3 ">รหัสผ่านไม่ถูกต้องกรูณากรอกใหม่</div>
+            </div>     
+            
+
+        </div>
+    </form>
+
+
+
+
+
+
+
+    
+     
+                 
+        
+       
+     
+    
+   
+   
+    
+
+   
+       
+    
+  
+    
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+   
+</body>
+</html>
+    
+
+ 
+
+    
+
+
+

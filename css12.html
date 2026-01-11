@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox จัด laout</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }    
+        .flex-container{
+            display: flex; 
+                                       /*ค่าเริ่มต้นจะเป็นแนวนอน*/
+            background-color: aqua;         
+            /*flex-direction:column;              /* เรียงแนวตั้งตามลำดับ 1 2 3*/
+            /*flex-direction: column-reverse;      /* เรียงแนวตั้งย้อนลำดับ 3 2 1*/
+            /*flex-direction: row-reverse;        /* เรียงแนวนอนย้อนลำดับ 3 2 1*/
+            flex-direction: row;                 /* เรียงแนวนอนตามลำดับ 1 2 3*/
+                          
+            /*flex-wrap: nowrap;                    /*ไม่มีการห่อ ส่วนเกินให้เกินไป*/             
+            /*flex-wrap: wrap-reverse;            /* ส่วนเกินปัดย้อนขึ้น แต่ยังอยู่ในกรอบ*/
+           /* flex-wrap: wrap;                      /* wrap=การห่อระำทในส่วนที่เิน */
+
+          
+            
+         
+           
+        }
+      
+        .item{                                  /*เริ่มต้นให้ทุก item*/
+            background: yellow;
+            border: 1px solid black;
+           /* width: 200px;*/
+            margin: 10px;
+            padding: 10px;
+            text-align: center;
+            border-radius: 10px;
+            /*flex: 1;              /* ทุกตัวขนาดเท่ากัน และเต็ม container*/
+
+        }
+        .item-1{
+            flex: 2;             /* = ให้ item1 มีขนาดเป็น 2เท่าของคนอื่น เร่มจาก 1*/
+        }
+        .item-2{
+            flex-shrink:2 ;      /*  item2 หดตัว2เท่าของเพื่อน*/
+        }
+        .item-3{
+            flex-grow:3 ;         /* item 3 ขยาย 3  เท่าคนอื่น*/
+        }
+        .item-4{
+            flex-basis: 200px;      /*  ค่าความยืดหยุ่่นเริ่มต้น คือยาวเริ่มต้น*/
+        }
+
+    </style>
+
+
+
+
+</head>
+<body>
+    <div class="flex-container">
+        <div class="item item-1">
+            <h3>item 1</h3>
+        </div>   
+         <div class="item item-2">
+            <h3>item 2</h3>
+        </div>   
+          <div class="item item-3">
+            <h3>item 3</h3>
+        </div> 
+        
+        
+         <div class="item item-4">
+            <h3>item 4</h3>
+            <P>กว้าวตายตัวที่200</P>
+        </div>   
+         <div class="item item-5">
+            <h3>item 5</h3>
+        </div>   
+          <div class="item item-6">
+            <h3>item 6</h3>
+        </div> 
+
+
+    </div>
+
+
+    
+</body>
+</html>
+  

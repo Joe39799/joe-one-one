@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เรียน bootstrap11 การซ่อนเนื้อหาและการโชว์</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"rel="stylesheet">
+    <script src="js/bootstrap.bundle.js"></script> 
+
+</head> 
+<body>                           
+    
+    <div class="containner my-5">         <!--javascript ใน bootstrap-->
+        <button class="btn btn-success"    
+          
+            data-bs-toggle="collapse"        
+            data-bs-target="#collapse-content">ดูข้อมูลเพิ่มเติม</button> 
+        
+            <div id="collapse-content" class="collapse my-5"> <!--collapse=การกดปุ๋ม ซ่อน แสดงเนื้อหา-->     
+                <div class="card ">
+                    <div class="card-body">
+                        <P>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Veniam voluptatibus ut mollitia, laborum in consequatur voluptatum laboriosam non incidunt aliquid. Deleniti sapiente laborum dolorum quas delectus id, animi ipsam eos.</P>
+                    </div>
+                </div>
+            </div>
+        <hr>
+                                <!--accordion = การสร้าง collapse แบบมีเมนู =หลายข้อย่อยที่จะซ่อน-->
+           
+            <div class="accordion" id="accordion-basic">   
+                <div class="accordion-item">                <!-- หัวข้อหรือเมนู-->
+                    <h2 class="accordion-header">
+                        <button class="accordion-button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#content1">
+                            ท่องเที่ยว
+                        </button>
+                    </h2>
+                    <div id="content1">              <!--content = ใส่เนื้อหา = ใส่ใน dody -->
+                        <div class="accordion-body">           
+                            <p>ท่องเที่ยวทะเลฝั่งอันดามันไปกับเรา เรือสำราญ เจ เจ ทราเวล</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div  class="accordion" id="accordion-basic">
+                <div class="accordion-item">                <!-- หัวข้อหรือเมนู-->
+                    <h2 class="accordion-header">
+                        <button class="accordion-button "
+                            data-bs-toggle="collapse"
+                            data-bs-target="#content2">
+                            เรียนคอม
+                        </button>
+                    </h2>
+                    <div id="content2">              <!--content = ใส่เนื้อหา = ใส่ใน dody -->
+                        <div class="accordion-body">           
+                            <p>การเรียนคอมเราสามารถเรียนรู้ด้วยตัวเองได้ทางยูทูป</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>       การซ่อนภาพ
+            <div  class="accordion" id="accordion-basic">
+                <div class="accordion-item">                <!-- หัวข้อหรือเมนู-->
+                    <h2 class="accordion-header">
+                        <button class="accordion-button "
+                            data-bs-toggle="collapse"
+                            data-bs-target="#content3">
+                            ภาพสวยๆ
+                        </button>
+                    </h2>
+                    <div id="content3">              <!--content = ใส่เนื้อหา = ใส่ใน dody -->
+                        <div class="accordion-body">
+                            <img src="data:image/jpeg;base64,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" >         
+                            <p>ตัวอย่างชุดว่ายน้ำ</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+    </div>
+    <div id="clock"></div>          <!--javascript widjet = การนำเอา ่java มาเขียนที่html ส่วนใหญ่เป็นแบบสั้นๆ-->
+    <script>                        
+        function updateClock(){
+            document.getElementById("clock").innerHTML= new Date().toLocaleString();
+    }
+    setInterval(updateClock,1000);
+    </script>     
+    <hr>                                 <!--tooltip = ข้อความสั้นๆให้แสดงผล-->
+    
+    <div class="containner my-4">        <!-- data-bs-toggle = การสร้างที่ใช้เครื่องมือ tooltip -->
+        <button                                 
+        class="btn btn-success"
+        data-bs-toggle="tooltip" 
+        data-bs-placement="button"      
+        title="8:30 - 16:30" 
+        data-bs-html="ture"        
+         >เวลาเปิดลงทะเบียน</button>          <!--data-bs-tollgel =ปู่มสวิสสั่งให้เปิด ปิด elememtบางตัวใดตัวหนึ่ง-->
+                                        <!--data-bs-placement =บอกตำแหน่งของ tooltipว่าจะอยู่ตรงไหน อันนี้ให้อยู่ด้านบน-->
+    </div>
+                <!--ยังใช้ไม่ได้ต้องมี import คำสั่ง  java ใหเปิดใช้ tooltip-->
+
+
+            
+
+    <div class="containner my-4">     <!--กล่องข้อความเด้งขึ้นมา-->
+        <button class="btn btn-info"
+        data-bs-toggle="popover"
+        title="ที่อยู่ของผม"
+        data-bs-content="โคราช">คลิ้กดูที่อยู่
+        </button>
+    </div> 
+    <hr>  <!--กล่องข้อความที่โต้ตอบได้  = modal-->
+    <div class="containner my-4">
+        <button class="btn btn-info" data-bs-target="#showform" data-bs-toggle="modal">ต้องการลงทะเบียน</button>
+        <div class="modal fade" id="showform">
+            <div class="modal-dialog">                <!--modal = ต้องจัดการก่อนถึงไปหน้าเดิมได้-->
+                <div class="modal-content">           <!--กล่องสนทนา/กล่องแจ้งเตือน-->
+                    <div class="modal-header">   (1 หัวข้อ)
+                        <h5 class="modal-title">แบบฟอร์มลงทะเบียน</h5>
+                        <button class="btn btn-close"data-bs-dismiss="modal"></button>
+                    </div>    
+                    <div class="modal-body">  (2 เนื้อหา)
+                        <form>
+                            <div class="form-group">
+                                <label>ชื่อ</label>
+                                <input type="text" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label>นามสกุล</label>
+                                <input type="text" class="form-control">
+                            </div>
+                             <div class="form-group">
+                                <label>เบอร์โทร</label>
+                                <input type="tel" class="form-control">
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer">  (3 ส่วนท้าย)
+                        <button class="btn btn-warning" data-bs-dismiss="modal">ยกเลิก</button>
+                        <button class="btn btn-success">บันทึกข้อมูล</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </div> 
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+   
+</body>
+</html>
+    
+
+ 
+
+    
+
+
+

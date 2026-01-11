@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เรียนcss magin padding</title>
+    <style>
+        body{
+            background-color: aqua;      /*อยู่ด้านหลังกล่องข้อความ  */
+            background-image:url(https://cdn.pixabay.com/photo/2025/09/29/02/57/minimalist-portrait-9861449_640.png)
+        }
+         /* background-attachment:fixed=ภาพเลื้อนตามหน้าจอขึ้นลง*/    
+         /* background-position: center (ให้ตำแหน่งภาพ มีหลายแบบ*/
+         /* background- imag: no repeat fixed center=ไม่ทำซ้ำ อยู่กับที่ตรงกลางไม่เลื่อนตามหน้าจอ*/
+          
+        
+        div{
+            border: 2px dashed blue;              /* padding=เนื้อหาห่างกรอบในตัวเอง*/
+        
+            margin-top:10px ;                       /*margin =ระยะห่างของกล่อง  */
+            margin-bottom:30px ;                  /* กำหนดแบบห่างซ้าย ขวามาตราฐาน*/
+                                                 /* แต่บน ล่างเราหำหนด*/
+        }
+        .box-1{
+           
+            padding: 20px 60px 20px;                 /*บน , ขวา.ซ้าย,ล่าง */
+            background-color: antiquewhite;
+        }
+        .box-2{                                          /*  .box เพราะใช้ class*/
+            margin-left: 40px;                        /*magin= กรอบเส้นห่างกันหรือห่างจอ*/
+            padding: 10px 30px 50px 70px;      /*   บน ขวา ซ้าย ล่าง*/
+            color: blueviolet; 
+            font-style: oblique;  
+            font-weight: lighter;                                      /*padding=เนื้อหาห่างกรอบใน*/
+                                                   /* บน  ขวา   ล่าง   ซ้าย  วนตามนาฬิกา*/
+                                                    /*  บน  ขวา+ซ้าย  ล่าง*/
+                                                   /*  บน+ล่าง   ชวา+ซ้าย*/
+            background-color: yellow;           /* ใส่สีพื้นหลัง*/
+           
+        } 
+        .box-3{
+            margin-top: 60px;
+            margin-right: 50px;                          /*ไม่ทำซำ้จึงเหลือสีพื้นหลังใน box3*/
+            padding: 40px 40px 40px 40px;                   /*-repeat=ซำทั้งx=แนวนอน y=แนวตั้ง  */
+            background-color: orange;
+            background-repeat: no-repeat;               /* no-repeat=ไม่ให้ทำซำ้*/
+            background-attachment: fixed;              /*  ภาพหอยทาส*/
+                                                      /* ขยายให้ครอบคลุมทั้งหมด*/
+            background: orange no-repeat fixed cover;      /*เขียนบันทัดเดียว*/
+
+           /* background-position:right-bottom ;  /* ล๊อกตำแหน่ง= ให้ภาพพื้นหลังอยู่ขวาล่าง */ 
+           /* background:  สามารถเขียนบันทัดเดียวได้*/ 
+
+            color: white;                            /*  ให้ตัวหนังสือมีสี*/
+            background-image: url("https://cdn.pixabay.com/photo/2019/09/26/22/54/wstezyk-huntsman-4507174_640.jpg")
+           
+                                           
+        }
+        .box-4{
+            margin: 40px 60px 20px 20px;       /* การเขียนแบบย่อ ทั้ง margin,padding*/
+            
+            padding: 70px 70px;
+            background-color: rgb(207, 59, 59);
+           
+            color: blue;
+            font-style: italic;
+            font-weight: bolder;
+        }
+        img{
+            width: 300px;
+            margin-left: 20px;
+            margin-top: 50px;
+        }
+           
+    </style>
+</head>
+<body style="height: 2000px;">
+    <div class="box-1">
+        <p>>>>>>>>>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Repellendus porro recusandae, numquam consectetur delectus facilis quos est ad nostrum voluptas officia eos error? Praesentium quasi, mollitia dolores minima molestias facere.</p>
+    </div>    
+    <div class="box-2">
+        <p>0000000Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officia vel unde cum aut suscipit deserunt ex praesentium dolore atque voluptates impedit nulla, deleniti veniam adipisci corrupti quos ab mollitia corporis!</p>
+    </div> 
+    <div class="box-3">
+        <p>111111Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tempora omnis deserunt, iure in provident doloremque repellendus eaque sequi harum odit ea earum. Debitis, neque! Laborum perferendis perspiciatis harum amet dicta!</p>
+    </div>
+    <div class="box-4"> 
+        <p>22222Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ut alias eveniet laudantium inventore. Sunt, quae voluptatem. Repudiandae id cumque labore? Fugiat et molestias consequuntur necessitatibus porro fuga maiores illum natus.</p>
+    </div>
+    <img src="https://cdn.pixabay.com/photo/2019/09/26/22/54/wstezyk-huntsman-4507174_640.jpg" alt="">
+    <img src="https://cdn.pixabay.com/photo/2019/09/26/22/54/wstezyk-huntsman-4507174_640.jpg" alt="">
+</body>
+</html>

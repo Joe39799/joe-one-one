@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>มินิโปรเจ็ก ร้านสเต๊ก </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+
+<body style="height: 3000px;">
+    <!--  ส่วนที่ 1 navbar  -->
+    <nav class="navbar navbar-expand-sm navbar-warning bg-warning  fw-bold">
+        <div class="container ">
+            <a class="navbar-brand " href="#">sterk house by JOE</a>
+                <i class="fas fa-drumstick-bite"></i> strek house
+            <button class="navbar navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbar-nav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">หน้าแรก</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">เมนู</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">จองโต๊</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">ติดต่อเรา</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!--   ส่สนที่ 2 carousel-->
+    <div id="mycarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#mycarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#mycarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#mycarousel" data-bs-slide-to="2"></button>
+        </div>
+    <!--ข้อมูลภายในที่ต้องเก็บ-->
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://cdn.pixabay.com/photo/2017/06/18/18/54/pork-steak-2416774_640.jpg"
+                    class="d-block w-100 " height="300">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3 class="text-dark fw-bold fst-italic ">สเต๊กจานโปรด</h3>
+                    <p>มีเสริพตลอดทั้งปี</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8-p4HcR1A8hBzDm-lrB11_dtK5zgXEA5TpntfygB-o6e7_BlvSJ24XN0&s"
+                    class="d-block w-100" height="300">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3 class="text-dark fw-bold fst-italic">สเต๊กจานโปรด</h3>
+                    <p>มีเสริพตลอดทั้งปี</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwS-lzreQDgn-nKc-LZ7AbwCQOU-d9Jm90pLPUY8sTnboRZCnf4CK5Xzk&s"
+                    class="d-block w-100 " height="300">
+                <div class="carousel-caption d-none d-md-block">
+                    <h3 class="text-dark fw-bold fst-italic">สเต๊กจานโปรด</h3>
+                    <p>มีเสริพตลอดทั้งปี</p>
+                </div>
+            </div>
+        </div>    
+            <!--  ส่วน control สั่งเดินหน้า  ถอยหลัง -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#mycarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#mycarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+        <!-- card + grid -->
+    <div class="container my-5">
+        <h2 class="text-center mb-4">เมนูยอดนิยม</h2>
+        <div class="row g-4">
+            <div class="col col-md-4">
+                <div class="card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwS-lzreQDgn-nKc-LZ7AbwCQOU-d9Jm90pLPUY8sTnboRZCnf4CK5Xzk&s"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="title">ribeye steck</h5>
+                        <p class="card-text">เนื้อนุ่ม ฉ่ำ ย่างระดับ medium</p>
+                        <span class="badge bg-success">450 บาท</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col col-md-4">
+                <div class="card h-100">
+                    <img src="https://cdn.pixabay.com/photo/2017/06/18/18/54/pork-steak-2416774_640.jpg"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="title">sirloin steck</h5>
+                        <p class="card-text">เนื้อนุ่ม ฉ่ำ ย่างระดับ medium</p>
+                        <span class="badge bg-success">420 บาท</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col col-md-4">
+                <div class="card h-100">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8-p4HcR1A8hBzDm-lrB11_dtK5zgXEA5TpntfygB-o6e7_BlvSJ24XN0&s"
+                        class="card-img-top">
+                    <div class="card-body">
+                        <h5 class="title">beef steck</h5>
+                        <p class="card-text">เนื้อนุ่ม ฉ่ำ ย่างระดับ medium</p>
+                        <span class="badge bg-success">550 บาท</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+   <!--================ tabel ======== -->
+    <div class="container mb-5">
+        <h2 class="text-center mb-3"><mark>รายการอาหารวันนี้</mark></h2>
+        <table class="table  table-striped table-hover">
+            <thead class="table-dark">
+                <tr>
+                    
+                    <th>รหัสสินค้า</th>
+                    <th>ชื่ออาหาร</th>
+                    <th>ราคา(บาท)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>001</td>
+                    <td>วากิล สเต๊ก</td>
+                    <td>400</td>
+                </tr>
+                <tr>
+                    <td>002</td>
+                    <td>ที-โบน สเต๊ก</td>
+                    <td>500</td>
+                </tr>
+                 <tr>
+                    <td>003</td>
+                    <td>สามอล สเต๊ก</td>
+                    <td>600</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3" class="text-center bg-secondary">เมนูสลัดฟรี</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+    <!-- ============ form ========-->
+    <div class="container">
+        <h3 class="text-dark"><mark>สำรองที่นั่ง จองโต๊</mark></h3>
+        <form class="row g-3">
+            <div class="col-md-6">
+                <label class="form-label">ชื่อ-นามสกุล</label>
+                <input type="text" placeholder="ป้อนชื่อและนามสกุล" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label">เบอร์โทร</label>
+                <input type="tel" placeholder="ป้อนหมายเลขโทรศัพท์" class="form-control"required>
+            </div>
+            <div class="col-12">
+                <label class="form-label">วันที่จอง</label>
+                <input type="date" placeholder="วันที่จอง" class="form-control" required>
+            </div>
+            <div class="col-md-6">
+                <h5 class="text-muted "><mark>จำนวนที่นั่งจอง</mark></h5>
+                <select class="form-select">จำนวนคน
+                    <option>1-2 คน</option>
+                    <option>3-4 คน</option>
+                    <option>5 คนขึ้นไป</option>
+                </select>    
+            </div>
+            <div class="col-12">
+                <label class="form-label">หมายเหตุ</label>
+                <textarea class="form-control" rows="3">แจ้งเมนูอาหารล่วงหน้าได้</textarea>
+            </div>
+            <div class="col-12 text-center">
+                <button class="btn btn-danger btn-lg">
+                    <i class="fas fa-utensils">จองโต๊</i>
+                </button>
+                
+            </div>
+        </form>        
+    </div>  
+  
+      <!--alert example-->
+    <div class="container my-4">
+        <div class="alert alert-info alert-dismissible fade show" role="alert">
+            <i class="fas fa-info circle"></i> <strong> ข่าวดี ! </strong>  จอง 4 ที่นั่งขึ้นไป รับส่วนลดพิเศษ 10%
+            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+        </div>
+    </div>
+    <!--footer-->
+    <footer class="footer">
+        <div class="container text-center bg-secondary py-3">
+            <h5 class="mb-3">streck house by JOE</h5>
+            <P>บริการอาหาร สเต๊ก สลัด ทั้งในและนอกสถานที่</P>
+            <div class="mb-3">
+                <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-2x"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-youtube fa-2x"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-line fa-2x"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-2x"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-envelope fa-2x"></i></a>
+                <p class="text-white"><i class="fas fa-phone">  096-5263979</i></p>
+            </div>
+            <p class="mb-0">&copy;2026 Dev and Web by JOE.All rights reserved.</p>
+        </div>
+    </footer>
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

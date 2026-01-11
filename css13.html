@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>justify-content การจัดตำแหน่่ง</title>
+</head>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        .flex-container{
+            display: flex;                               /* ค่าเริ่มต้นแนวนอน*/
+            background-color: burlywood; 
+            color: blue; 
+            /*flex-direction: column;  =จัดในแนวตั้ง*/
+            flex-direction: row;
+            height: 100vh;
+           
+            margin: 20px;
+            justify-content: flex-start;          /*สต๊าท=ชิดซ้าย = ค่าเริ่มต้น*/
+            justify-content: flex-end;             /* end = ชิดขวา*/
+            justify-content: center;                 /* กลาง*/
+            justify-content: space-around;          /* ห่างกระจายเท่าๆกัน*/
+            justify-content: space-between;          /*ชิดซ้าย กลาง ชิดขวา*/
+            align-items: flex-start;             /*แนวนอนทั้งชุดอยู่บนเหมือนค่าเริ่มต้น*/
+            align-items: flex-end;              /*แนวนอนทั้งชุดย้ายมาขวามือ*/
+            align-items: center;                     /*แนวนอนทั้งชุดย้ายมาแถวกลาง*/
+                    
+                           
+                         
+                              
+        }
+        .logo{
+            background-color: yellow;
+            width: 100px;
+            height: 100px;
+            border: 1px solid black;
+            border-radius: 5px;
+            margin: 5px;
+            padding: 5px;
+            text-align: center;                    /* เราให้ทุก logo อยู่กลาง*/
+        }
+       
+        .logo1{
+            align-self:flex-start ;                /* แต่เราอยากให้ logo1 ไปบน*/
+        }
+        .logo2{
+            align-self:center ;                    /*  logo2 อยู่กลางอยู่แล้วไม่ต้องระบุอีกได้*/
+        }
+        .logo3{
+            align-self: flex-end;                /* ให้ logo3 ไปล่าง*/
+        }
+
+
+
+
+    </style>
+<body>
+    
+
+    <div class="flex-container">
+        <div class="logo logo1">
+            <h3>logo 1</h3>
+        </div>
+
+         <div class="logo logo2">
+            <h3>logo 2</h3>
+        </div>
+
+         <div class="logo logo3">
+            <h3>logo 3</h3>
+        </div>
+    </div>
+</body>  
+</html>             
+                          
+
+
+
+
+
+  

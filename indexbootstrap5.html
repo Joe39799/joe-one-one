@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เรียน bootstrap5 list-group</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"rel="stylesheet">
+     
+</head>
+<body style="height: 3000px;">
+    <div class="container" style="margin-top:20px;">   <!-- lis แบบ ul -->
+        <ul class="list-group">
+            <li class="list-group-item">item 1</li>
+            <li class="list-group-item">item 2</li>           
+        </ul>
+        <br>
+        <ul class="list-group">                                 <!-- lis แบบ link-->
+            <a href="#" class="list-group-item">item-1link</a>
+            <a href="#" class="list-group-item">item-2 link</a>
+        </ul>
+        <br>
+         <ul class="list-group">                               <!-- lis แบบ active-->
+            <a  href="#"class="list-group-item active">item1</a>
+            <a  href="#"class="list-group-item">item2</a>
+        </ul>
+        <br>
+        <ul>                                <!--การกำหนดสี-->
+            <li class="list-group">list regular</li>  <!--regular = ปรกติ-->
+            <li class="list-group-item list-group-item-primary">list primary</li>
+            <li class="list-group-item list-group-item-seconsary">list seconsary</li>
+             <li class="list-group-item list-group-item-warning">list warning</li>
+            <li class="list-group-item list-group-item-success">list success</li>
+            <li class="list-group-item list-group-item-info">list info</li>
+        </ul>
+
+        <br>
+
+        <ul class="list-group list-group-flush">     <!--listแบบไม่มีขอบข้าง-->                    <!-- lis แบบไม่มีขอบข้าง-->
+            <a class="list-group-item  list-group-flush">item1</a>
+            <a class="list-group-item  list-group-flush">item2</a>
+            <a class="list-group-item  list-group-flush">item3</a>
+        </ul>
+
+        <ol class="breadcrumb"> <!-- breadcrumb= ตัวนำทางของเว็บว่าอยู่ส่วนไหน เส้นทางเข้าถึงหน้าเว็บ-->
+            <li class="breadcrumb-item">สินค้า</li>
+            <li class="breadcrumb-item">ทีวี</li>
+            <li class="breadcrumb-item">คอมพิวเตอร์</li>
+            <li class="breadcrumb-item">สายไฟ</li>
+        </ol>
+
+        <br>
+                                                   <!--แบบมี link-->
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item"><a href="#">สินค้า</a> </li>
+            <li class="breadcrumb-item"><a href="#">คอมพิวเตอร์</a></li>
+            <li class="breadcrumb-item"><a href="#">ทีวี</a></li>
+            <li class="breadcrumb-item"><a href="#">สายไฟ</a></li>
+        </ol>
+    
+
+        <br>
+
+        <ul class="list-group">         <!--badge= แสดงสถานะ เช่น จำนวน hot sale new-->
+            <li class="list-group-item d-flex justify-content-between">สินค้าทั้งหหมด<span class="badge bg-info">45</span></li>
+            <li class="list-group-item d-flex justify-content-between">คอมพิวเตอร์<span class="badge bg-success">15</span></li> 
+            <li class="list-group-item d-flex justify-content-between">ทีวี<span class="badge bg-warning">15</span></li>
+            <li class="list-group-item d-flex justify-content-between">สายไฟ<span class="badge bg-danger">15</span></li>         
+        </ul>
+    </div> 
+    <div class="alert">       
+         <strong>simple alert</strong>
+    </div>   
+     <div class="alert alert-info">       <!--การกำหนดสีให้ alert-->
+         <strong> alert1(info)</strong>
+    </div>  
+     <div class="alert alert-danger">       
+         <strong> alert2(danger)</strong>
+    </div>  
+     <div class="alert alert-dark">       
+         <strong> alert3(dark)</strong>
+    </div>  
+     <div class="alert alert-light">       
+         <strong> alert4(light)</strong>
+    </div> 
+              <!--การให้สี alert กล่องแจ้งเตือน-->
+    <div class="alert alert-success">
+        <strong>alert link</strong>
+        <a href="#"class ="alert-link">ดูข้อความ</a>
+    </div> 
+
+    <div class="alert alert-info alert-dismissible">  <!--dismissibleการปิดการแจ้งเตือนalert-->
+        <buttom class="btn-close"data-bs-dismiss="alert"></buttom>
+        <h2 class="alert-heading">Hello joe</h2>
+    </div>
+            <!--การสร้าง progressbar พร้อม text-- =การสร้างกรอบบอกความคืบหน้า-->
+    <div class="progress">                                  <!--สีค่าเริ่มต้น=primary-->
+        <div class="progress-bar" style="width: 50%;"></div> <!--บอก50แต่ไม่ใส่textอาจดูไม่ออกว่า50จริง-->
+    </div>
+    <br>
+    <div class="progress">
+        <div class="progress-bar " style="width: 75%;">75%</div> <!--ใ่ส่ texy เพื่อบอกตำแหน่ง bar-->
+    </div>
+    <br>
+    <div class="progress">
+        <div class="progress-bar bg-danger" style="width: 75%;">75%</div> <!--ใส่สีให้ bar-->
+    </div>
+    <br>
+     <div class="progress">
+        <div class="progress-bar bg-warning" style="width: 75%;">75%</div> <!--ใส่สีให้ bar-->
+    </div>
+    <br> 
+   <div class="progress">
+        <div class="progress-bar bg-success" style="width: 95%;">95%</div> <!--ใส่สีให้ bar-->
+    </div>
+    <br>
+            <!--ความสูงกำหนดที่ progress  ความกว้างกำหนดที่ progress-bar -->
+    <div class="progress" style="height: 30px;"> 
+        <div class="progress-bar bg-success" style="width: 95% ">95%</div> <!--ใส่สีให้ bar-->
+    </div> 
+    <br> 
+    <div class="progress" style="height: 30px;">  <!--bar-striped = การใส่ลายให้ ิbar-->
+        <div class="progress-bar-striped bg-warning " style="width: 95% ">95%</div> <!--ใส่สีให้ bar-->
+    </div> 
+    <br>
+          <!--การให้ลายเคลื่อนไหวได้  bar-aimation-->
+    <div class="progress" style="height: 30px;">  <!--bar-striped = การใส่ลายให้ ิbar-->
+        <div class="progress-bar-striped progress-bar-animated bg-success " style="width: 95% ">95%</div> <!--ใส่สีให้ bar-->
+    </div> 
+    <br>        <!--การให้แบบหลายสี-->
+      <div class="progress" style="height: 30px;"> 
+        <div class="progress-bar-striped progress-bar-animated bg-success " style="width: 25% ">25%</div> <!--ใส่สีให้ bar-->
+        <div class="progress-bar-striped progress-bar-animated bg-warning text-center " style="width: 25% ">l</div>
+        <div class="progress-bar-striped progress-bar-animated bg-primary text-center " style="width: 25% ">love</div> <!--ใส่สีให้ bar-->
+        <div class="progress-bar-striped progress-bar-animated bg-danger text-center" style="width: 25% ">you</div>
+        
+    </div> 
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+   
+</body>
+</html>
+    
+
+ 
+
+    
+
+
+

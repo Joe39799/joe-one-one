@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>beforr after</title>
+    <style >    
+        
+        .is-required::before{               /*is requred= ต้องใส่*/
+            content: "*";                   /* befor ใส่ก่อน*/
+            color: red;
+            padding: 3px;
+        }
+        .is-required::after{
+            content: "***";
+            color: blue;                /* after = ใส่หลัง*/
+        }
+        body{
+            background-color: bisque;
+            color: white;
+        }
+        header{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            height: 100vh
+        } 
+        header>h1{
+            font-size: 1cm;
+            margin: 10px;
+        }
+        header::after{
+            content:"" ;
+            background: url('https://cdn.pixabay.com/photo/2015/12/03/02/21/child-1073638_1280.jpg')no-repeat center center/cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index:-1;
+            opacity: 0.7;                       /* ให้ภาพมัว การทึบแสง*/
+
+        }
+
+    </style>
+
+
+
+</head>
+<body>
+    <label for=""class="is-required">Name</label>
+    <input type="text">
+    <header>
+        <h1>webside by joe</h1>
+        <p>การหัดเรียนทำเว็บในหัวข้อ before after</p>
+    </header>
+    
+</body>
+</html>
+   
+
+
+
+
+    
+         
+       
+
+
+
+
+  

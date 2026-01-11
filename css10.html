@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>responsive Webdesign</title>
+    <style>
+        body{
+            background: grey;
+            color: white;
+            text-align: center;
+            padding: 100px;
+        }
+        h1{
+            display: none;
+        }
+        @media (max-width:200px){ 
+            body{
+                background-color: aqua;
+            }
+            #smartphone h1{
+                display: block;
+            }
+        }
+        @media (min-width:201px) and (max-width:368px){
+            body{
+                 background-color: blue;
+            }
+            #tablet h1{
+                display: block;
+            }
+        }
+        @media (min-width:369px) and (max-width:500px){
+            body{
+                background-color: blueviolet;
+            }
+            #laptop h1{
+                display: block;
+            }
+       
+        }
+        @media(min-width:501px){
+            body{
+                background-color: burlywood;
+            }
+            #widescreen h1{
+                display: block;
+            }
+        }
+        @media(max-height:500px){         /*สูงไม่เกิน 500 = แนวนอน = โทรศัพท์ดูแนวนอน*/
+            body{
+                background-color: orangered;
+            }
+            #landscape h1{             /*จัดภาพแนวตั้ง - นอน*/
+                display: block;
+            }
+        }
+    </style>
+
+
+
+
+
+
+
+
+
+</head>
+<body>
+    <div id="smartphone"><h1>smartphone</h1></div>
+    <div id="tablet"><h1>tablet</h1></div>
+    <div id="laptop"><h1>laptop</h1></div>
+    <div id="widescreen"><h1>TV</h1></div>
+    <div id="landscape"><h1>landscape</h1></div>
+
+    
+</body>
+</html>
+ 
+       
+       

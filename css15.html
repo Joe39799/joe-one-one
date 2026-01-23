@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>การจัดแบบระบุพื้นที่(ใช้เป็นมาตราฐาน)</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <style>
         .grid-container{
             display: grid;                          /*1fr=1ส่วน , 3fr=3ส่วน  รวม 4 ส่วน*/
@@ -14,7 +17,7 @@
             'header header header' 4fr 
             'sidebar content aside' 11fr
             'footer footer footer' 2fr
-            / 1fr 3fr 2fr; 
+            / 1fr 3fr 1fr; 
             gap: 10px;
            
            
@@ -58,7 +61,53 @@
             color: red;
             text-align: left;
         }
-
+        #grid-container{
+            display: grid;
+            grid-template:
+            'header header header' 4fr 
+            'sidebar content aside'  11fr
+            'footer footer footer' 2fr
+            / 1fr 3fr 1fr;
+            gap: 10px;
+        }
+        .header{
+            grid-area:header ;
+            background-color: rgb(94, 4, 4);
+            color: rgb(233, 213, 213);
+            text-align: center;
+            padding: 1cm;
+            font-size: 20px;
+        }
+        .sidebar{
+            grid-area: sidebar;
+            background-color: rgb(128, 118, 118);
+            color: blue;
+            text-align: left;
+        }
+        .content{
+            grid-area: content;
+            background-color: yellow;
+            color: black;
+            text-align: center;
+        }
+        .aside{
+            grid-area: aside;
+            background-color: rgb(230, 147, 175);
+            color: black;
+            text-align: center;
+        }
+        .footer{
+            grid-area: footer;
+            background-color: rgb(179, 171, 171);
+            color: rgb(34, 2, 2);
+            text-align: left;
+            font-style: italic;
+            font-weight: bold;
+        }  
+        .no-bullet{
+            list-style: none;
+            padding: left 5px; 
+        }
 
     </style>
 
@@ -86,6 +135,31 @@
             <a href="#"facebook>jj</a>
         </div>
     </div>
+    <hr>
+    <div id="grid-container">
+        <div class="header">frontend dev</div>
+        <div class="sidebar">
+            <ul class="no-bullet">    <!--แบบไม่ใช้boostrap ต้องไปเขียนในcssด้วย-->
+                <li>html</li>
+                <li>css</li>
+                <li>js</li>
+            </ul>
+        </div>    
+        <div class="content">
+            <ul class="list-unstyled">  <!--แบบ bootstrap-->
+                <h2>เนื้อหา</h2>
+                <li>โครงสร้างเว็บไซต์</li>
+                <li>การตกแต่งเว็บไซต์</li>
+                <li>การตอบโต้กับผู้ใช้</li>
+            </ul>
+        </div>
+        <div class="aside">บทเรียนพื้นฐาน</div>
+        <div class="footer">สนใจติดต่อ
+            <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-2x"></i></a>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>  
 
@@ -93,7 +167,7 @@
 
     
          
-       
+        
 
 
 

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>start coding เรื่องราวของผม </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mitr:wgth@300;400;500&family=Playfair+Display:wght@700&display=swap"
+          rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+                    
+        .marquee-wrapper{
+            background-color: orange;
+            padding: 10px 0;
+            overflow: hidden;
+            white-space: nowrap;
+
+        }
+        .marquee-content{
+            display: inline-block;
+            color: azure;
+           
+             
+            animation:marquee 30s linear infinite;
+            font-weight: bold;
+            letter-spacing: 2px;
+               
+            padding-left: 100%; 
+         
+              
+        }
+        @keyframes marquee{
+            0% { 
+                transform:translateX(0);
+            }
+            100% {
+                transform:translateX(-100%);
+            }
+        }
+        a:hover .fa-brands{
+            color: rgb(243, 162, 105);
+            
+        }
+    </style>    
+</head>
+
+<body  style="height: 4000px;">
+    <!--navbar-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-warning text-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand "href="#">
+                <i class="fa-solid fa-laptop-code text-dark"> ผมอยากเป็น developer</i>
+            </a>    
+            <button class="navbar-toggler" type="button" data-bs-togger="collapse" 
+                data-bs-target="#navbar-nav">
+            </button>
+                <span class="navbar-toggler-icon"></span>
+            <div class="collapse navbar-collapse" id="navbar-nav">
+                <ul class="navbar-nav sm-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#hero">หน้าแรก</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="#about">เกี่ยวกับเรา</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="#่journey">จุดเริ่มต้น</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="#challenges">อุปสรรค์</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="#golds">ความคาดหวัง</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="#conclusion">ส่งท้าย</a>
+                    </li>    
+                </ul>
+            </div>
+        </div>
+    </nav>    
+    <!--hero slide--> 
+    <div id="hero-slide" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#hero-slide" data-bs-slide-to="0"class="active"></button>
+            <button type="button" data-bs-target="#hero-slide" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#hero-slide" data-bs-slide-to="2"></button>
+        </div>
+     
+        <!--hero-slide-item-->
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="data:image/jpeg;base64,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" 
+                 class="d-block w-75 m-auto" height="300" >
+               
+                <div class="carousel-caption  d-md-block ">
+                    <h3 class="text-danger fw-bold fst-italic">HTML  CSS  javascrip</h3>
+                    <p class="text-white">ด่านแรกที่ต้องเจอ</p>
+                </div> 
+            </div>    
+            <div class="carousel-item d-md-block">
+                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAJQArwMBEQACEQEDEQH/xAAcAAACAwEBAQEAAAAAAAAAAAAAAQIDBQQGBwj/xAA/EAACAQMCAgUHCQYHAAAAAAAAAQIDBBESMQUhBhNBYXEiMkJRgbHBBxQjNVJykbLRFUNEYqHCJjM2Y3Ph8f/EABsBAAMBAQEBAQAAAAAAAAAAAAABAwIEBQYH/8QAMREBAAIBAgQEBAUEAwAAAAAAAAECAwQRBRIhMTNBUXETIjShFDJhkfBSsdHhFSNC/9oADAMBAAIRAxEAPwD5a4kl0HEZSjgCJoZIjAGDQjhOAK0XRE6KrECsJYAyBmZRYJzKtjTmUWNKZIE5GBkNIEaiBHpApPSAPSAOTSIrq5MZSrbGzKLZrYiYwABoDhOKEpVdAS9ZWpArEpYBomgZlBoEpQaGlMlgacjAMyNIMmogSWkYNRAklEAekA5HInspujkcFuiMEMgBHgDNIDWRQlIWwQlqrUhK1lPANE0DMosaVpQY0pGBsSajkGTUAJJQAklAZJKmBJKmAPqwDKMtlgYGAIYAGkANRA0kgNNITcLYoStViErEpA1uAYmUGhpTJYGnJ6RsJRgBLFTBmVipjJNUgCSpAElSAklSGGBgy2MABgAeABqIGaQBJITSSBqOq6nTqTeIQlJ9yyY5oWpjvPaJdUOH3kv4aovvLT7zM5K+rqppNRbtSVq4Zcel1cPvVF8DM5qOivDdTPkkuGNefdUV4ZfwMfiK+ikcIyz3tB/s6h6V48/y0s/EPxHpDf8Awnrf7f7H7NoPlG85/wA1HC/o2P8AEfoxbgf9OT7f7S/Y9y4udFRrwW7pvOPYUrqKS4c3CtTj6xG8foojRabUotNbpotHV5lomJ2ldGl3DZ3WKkMk1SAGqY9iSVMNhuaphsN3l8GFBgAMADwANIRr7S2nc1VThhdspPaK9bM3vFI3l06bTX1GTko1adrZW6/y3Wl9qpyXsS+Jx2zWt26PpsPCtPij5vmlerpQWKdKlD7sET3mfN2xjxV/LWClfVmsdbPHqzyFspzbdlLrSfax7QXPKLqN7sNmeZBzGU2GsbMyWsNhu7eH3U6FZOMmjM13bpbr1ad/ou6bq6UqsFnK9JFdNeYtyy8vjWirbD8asdY/s4Iw7j0dnySagBGogW56QG40gD0gHksGFTwAGBA8AZ4ANXh8ersJz7ak8Z7l/wCnHqJ3tyvp+CY4ritk85k5S5kXrbojJLSwaiClFoCmEWDEosZIsCGQJbRflIbVW3bPMor1pr8VgnSdrRKuqrz6e8foqSPXfnaWAAwAMAABAHlMGFRgAEhA8AYA2rQ5cNo985+9HBn8R9Zwj6OPeVbMvQlrdFOHU+LdI+H2FdtUq1ZKpjtik217cYN4oi14iUNVlnDgtkr3h9jv/k/6PXVvKnQslaVMeTVoSeV7G8M7bYaTG2z5rDxXVY53m28ekvl3SjolxHo/VbuIKpauWIXFPzX4+pnJkw2o+k0uuw6uPl6W9Hm5weSTpmqqSGnKtgwBkspboG6ty1f0lLxJR3h0ZfBt7IZR7D84GoANQAagBakAGpAHlzCpADQACMAbVo/Vtv8Aen7zgz+I+t4T9HHvKtmXe9H8nf8ArThP/LL8kimHxIcfEfpL/wA84foA9F8ehWpU69KVKvCNSnNYlCaTTXegOJms7xPV816WfJtGWu66P47XK0k/yP4M5smCJ61e/o+M/wDjUfv/AJfL7yhUt6sqVanKnUi8SjJYafgcsxMd3tTNbRzVneHI9xJgZLKe6BurbtfOpk47w6MvhW9nJ1veeu/Odh1neBF1gAdYALrAA6wAwDCgBowAAAA1aX1bb+M/eefn8SX1/Cfo495VmHc9F8nb/wAccIX+5L8ki2DxIcPEvpb/AM836BPRfIgQee6V9LOHdHKGLiXXXUlmnbQflPvf2V3mL5IpG8uzR6HLqrfL0j1fEOknGLjjvE6vELtQVWphYgsKKWyOG9ued31OHBTT44x07MftMmAJOnugbq27feBKPzOnJ4U+zJ1v1nsR2fnM9z1gRawAcwA1gBqAMzRgwvylgC2GAAAgAatP6tt/GfvPPz+JL6/hP0Ue8qzDteg+TuSj064Q5PH0kl+MJFsHiQ4eJfTX/nnD9BNpR8ppJLnk9F8l7PnPTT5R6Vmp2fAZwq1tp3OMwh931vv2OfJmivSHt6LhM3+fP0j0/wAvk1xd1bu5nWrVZ1Kk3qnOby5PvOSZmesveiYjatY2iFUnkyUygwZJDJZT3QNQ2rbeBLzdV/Cn2YuT1o7Pzme55NEMgBkAWQAyAUTiie7tyRG6toaMwWAIsAQwAadP6toY7HNf1/7PPz+LL67hMx+Dj3lU3zMO1XG4qW11Sr0JuFWnJThOO8ZJ5TRuszHWEcm0/LLcvumnH+JWkra94nWqUZedBKMdXjpSKTlvboni0umxTz1pG7BlUlN8ia03m0pQ8lPO4COgbAEBSACynugaq2rfeJKO7qy9MVvaWIetHZ+cz3M0RZABsAWQAAFNE3baFbSGlJNIGS0oCGnAB22v0lpKjHz4Sc4r1p7nJqazvzPoeCZ68s4Z793PKWNyEbPYnooqvMsmoQvPVFb7jZhdGUYrcWykWiB1iA+cta9Y9i5oGtBsXMNa9YbDmhbbS6ytGMe17Ct0hrFPNbaG1NujbzqNNJRcY97fL9X7DOGs3vDfE88YNLafOY2/djcz1Hwew5gAMgAAAADqIk9C8KmNGYIbEkARkpvzZJeKyBbHTp3etSpNKS2kuTRi1q+bow4cvNFqb7u+n86qJfOLW3qP7WvQ344OS1cfk+h0+bV7f9m0+61WFKXnW8o/drp/2kp6dpd1Ym3esfuHwuk9o114KD/uFzS38OP6fug+EQfpVl40l8JMOeWfgx6T9kJcJiv30vbTl+g+ZmcMekq5cKx+/ivGMl8B88s/Ar6z+0q3wxr+KpLxk/0NRaU7Yqx3t9pR+YUE113EKUF26VKXuRqOae0Oe18FPzX+0tXh1xwjhsXKgp3VZ+nNKKRr4F7d5Sni2nwRtjiZlTfX1W/mpTwoLzYR2R048VccdHiazXZdVbe89PRy4KuIYADHcAGBwBgAWAI6hJ6V4VM0hKIMACShHLQpUpG8tOlBRpcjlt1l7uGIrjRw32morDNskum2tZVXhFa4olK2e0NFcKqKGcs18CpfjLw56tnVp7NmJwVUrrL+rmm60PSfLvJzghaNbf1V/OasfSZicMKRrrhX1Ttx+BicMK119lkbtT86EfwMzj2WrrIt3SkqNRZ6uOfAI5oK9cV47OepbweXFYOimSfN5Oo0WOYmauOcXFs6Ynd4mSnLKJpIARDgAAAIVNyT1Lqmac0ogwAJbS3Rmy+OOrSi/o0Q83s1n5BBcylYQtLe4NSUprKOmkOa8vTq2joxgolu4Lq0jz5CmGoliXlslnkTtCkSxrmnpkSmG4lySXMnMHucXgzsrW2y+nMnMOql5lfHmjMd1LTvDiuFiTOuk9HgamPmUMo45IbJDggAAEKm5J6mRUzTnsgCZgS2lujNnRi7tCLehEPN60flTpecUqjZ6XgS8pZOqjmu9XBZgbSctzDkBwxL6mvK5GZbh5y+jiRGysM6e5MIGWoXU2Yl0Y5dMGT83Rv0c1xuzpo8fUx1crKvPsTGyWRwQyAGQI57knq3Us05rEDBICXUuwzLox93dF+SiPm9KJ+VbS84pVK0vTcE5SR01c9nqKcvINpKaz5AcMi+xzFLcPMcQ84hZSGXPcm0iZk4WU90Zlajpg+Rh079HPX7S1Hl6hzMtDzrIMbAHBAAAJKpuSerkUs05pRBgIAvpdhmy2Pu64bEnoRPRfR3KVYl6Tgz5o6aoWekpt6TSSqu3gDhlXr5MUtw83f7kLNsue5MboLcUtwsgYlajojsYX8lNcrR52dystDz7oM0mBwQAACf/9k="             
+                class="d-block w-75 m-auto" height="300" >
+                <div class="carousel-caption  d-md-block">
+                    <h3 class="text-dark fw-bold fst-italic">นี่คือช่องทางเรียนของผม</h3>
+                    <p class="text-white">ขอบคุณ อ. ก้อง รักสยาม และ ai ทุกตัว</p>
+                </div> 
+            </div>    
+            <div class="carousel-item d-md-block">
+                <img src="data:image/jpeg;base64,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"           
+                class="d-block w-75 m-auto" height="300" >
+             
+                <div class="carousel-caption  d-md-block" >
+                    <h3 class="text-danger fw-bold fst-italic">code รันไม่ได้ logicไม่เข้าใจ</h3>
+                    <p class="text-white">จะไปต่อหรือว่าพอแค่นี้</p>
+                </div>
+            </div>     
+            <button class="carousel-control-prev" data-bs-target="#hero-slide"
+                data-bs-slide="prev"><i class="fa-solid fa-chevron-left" style="color: rgb(255, 153, 0); font-size: 2rem;" ></i>
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" data-bs-target="#hero-slide"
+                data-bs-slide="next"><i  class="fa-solid fa-chevron-right" style="color:rgb(255, 153, 0) ; font-size: 2rem;"></i>
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div> 
+    </div>
+    <!--marquee(ข้อความเลื่อน)--> 
+    <div class=" marquee-wrapper " >
+        <div class="marquee-content"> 
+            <i class="fas fa-star mx-2"></i> ผมอยากเป็น frontend-dev ผมอยากเป็น backend-dev ผมอยากเป็น fullstack-dev
+        </div>          
+    </div>   
+      
+   <!--hero section-->
+    <section id="hero" class="hero-section">
+        <div class="container text-center">
+            <div class="hero-content">
+                <i class="fa-solid fa-laptop-code "></i>
+                <h1 class="display-5 fw-bold">เมื่ออายุ 59 ปี แล้วมาเริ่มเรียนเขียน code</h1>
+                <p class="lead">อายุเยอะแล้วมาเรียนเขียน code ไปทำไม</p>
+                <a href="#about" class="btn btn-info btn-lg mt-3">
+                    อ่านเรื่องราวของผม  <i class="fa-solid fa-arrow-down"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+    <!--Question section-->
+    <section class="question-section py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class=" col-md-10 text-center">
+                    <h2 class="display-5 mb-4">
+                        <i class="fa-solid fa-question-circle text-warning">ตั้งคำถามกับตัวเองมาตลอดว่า</i>
+                    </h2>
+                    <blockquote class="blockquote">
+                        <p class="fs-4 fst-italic">อายุเยอะแล้วมาเรียนเขียน code ไปทำไม<br>จะเอาไปใช้อะไร แล้วจะทำได้ไหม ยากนะ</code></p>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--about section-->
+    <section id="about" class="my-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4 text-center">
+                    <i class="fa-solid fa-user-circle profile-icon fa-3x"></i> <!--ใช้แทนรูปprofile-->
+                </div>
+                <div class="col-md-8 mt-5">
+                    <h1>
+                        <i class="fa-solid fa-user">  ขอแนะนำตัวครับ</i>
+                    </h1>    
+                    <h3>สวัสดีครับ ผมชื่อเฉลิมเกียรติ สืบค้า</h3>
+                    <p class="lead">
+                        ผมเรียนจบคณะเกษตรศาสตร์ สาขาสัตวศาสตร์ มหาลัยขอนแก่น เมื่อปี 31 เมื่อจบใหม่ๆก็ทำงานตามสายงานที่ได้เรียนมา
+                        ประมาณ 6-7 ปี ทั้งอยู่ฟาร์มของบริษัท และย้ายสายมาอยู่ผ่ายขายยาสัตว์ และมีจุดเปลี่ยนที่มาขายเคมีซ่อมบำรุงสำหรับโรงงานด้วย
+                            
+                    </p>
+                       
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--section journey-->
+    <section id="journey" class="my-4 bg-light">        
+        <div class="container">
+            <h2 class="text-center mb-5">
+                <i class="fa-solid fa-road"></i>
+            </h2>
+            <div class="row">
+                <div class="col-md-4 mb-2">
+                    <div class="card h-100 card-shadow-sm">
+                        <div class="card-body">
+                            <h4 class="title">
+                                <i class="fa-solid fa-lightbulb text-warning "> เหตุผลอะไรที่มาเรียนcode</i>
+                            </h4>
+                            <p class="card-text">
+                                มันเริ่มมาจากการที่ลูกชายคนโตของผมเขาจบ ม.6 แล้วสนใจที่จะเรียนต่อด้านคอมพิวเตอร์
+                                แล้วเขาก็สอบเข้ามหาลัยขอนแก่นได้ในคณะวิทยาการคอม สาขาปัญญาประดิษฐ์ เป็นเด็กรุ่น 68 มหาลัยขอนแก่น
+                                สมความตั้งใจ ผมในถานะพ่อก็ดีใจเป็นธรรมดา แล้วรอวันที่จะได้ไปส่งเขาเข้าหอพักของมหาลัยซึ่งหอที่เขาจองได้เป็น
+                                หอ8 ที่เคยเป็นหอพักที่ผมเคยใช้ชีวิตอยู่ 4 ปีตอนที่เรียน และในช่วงเวลาที่รอวันกำหนดการเข้าหอ ผมเกิดสนใจขึ้นมาว่า
+                                เขาจะไปเรียนเกี่ยวกับอะไรบ้าง ก็เลยเปิดดูหลักสูตรในสาขาที่เขาเรียนก็คือสาขาปัญญาประดิษฐ์
+                                เห็นมีวิชา โปรแกรมมิ่ง แน่นอนว่ามันคือการเรียน code แน่ๆ หาข้อมูลมาได้ว่าเป็นภาษา 
+                                python อะ คือะไรหว่า จึงหาข้อมูลในเน็ต ก็พอจะเริ่มเข้าใจว่าภาษา คอม มีเยอะมาก แต่ผมจะมาโฟกัสที่
+                                python ที่ลูกชายจะใช้เรียนเป็นหลักแล้วกัน มาลองดูที่  youtube แล้ว อ่า มีสอนด้วย มาลองเรียนดูมันจะยังไง
+                                และนี้คือจุดเริ่มต้นของเส้นทางที่เขาเรียกกันว่า  <strong>programer</strong> 
+                                
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <h4 class="title">
+                                <i class="fa-solid fa-calendar-days text-primary">เริ่มเส้นทางสาย Dev</i>
+                            </h4>
+                            <p class="card-text">
+                                หลังจากได้เริ่มเรียน code ผ่านทางยูทูป โดยมีช่องของ อ. ก้อง รักสยาม เป็นครูคนแรก ภาษาแรก
+                                คือ python เรียนไปงงไป 4 รอบ 5 รอบ ก็พอจะเริ่มหูกระดิกบ้างละ ดุเส้นทางการเรียนซิ หะ มีการเขียนโปรแกรมเชืงวัตถุ
+                                อีก สำคัญ ถ้าเราพอจะเรียนดีขึ้นแล้วจะเอาไปใช้ทำอะไร ? นั่นซิ ถามตัวเองแล้วไม่มีคำตอบให้ตัวเอง 
+                                จบข่าว ... <br> แต่หลังจากวันที่เลิกเรียนcodeแล้วไม่นาน ได้เจอรุ่นพี่เขาบอกเขาเป็นโปรแกรมเมอร์
+                                แบบฟรีแลนส์ รับทำเว็บไซต์ต่างๆ อ้า ฟรีแลนส์ อายุ 59 ปี ไม่น่าจะใช่ปัญหาในการทำงาน ตัดสินใจจะเดินทางนี้แหละ
+                                 กลับมาหา อ. ก้อง ทางยูทูปอีกรอบ html ,css , javascript  คือเส้นทางที่ต้องเดิน หา ai เป็นตัวช่วย
+                                 ก็จะต้องทำ เพราะผมอยากเป็น<strong> developer</strong>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--section challenges-->
+    <section id="challenges" class="py-1">
+        <div class="container">
+            <h2 class="text-center mb-2">
+                <i class="fa-solid  fa-road-barrier text-danger fa-3x"></i>
+            </h2>
+            <div class="row">
+                <div class="col-md-4 mb-2">
+                    <div class="challenges-card text-center p-4">
+                        <i class="fa-solid fa-wrench fa-3x text-success mb-1"></i>
+                        <h4>อายุคือปัญหา ?</h4>
+                        <p>หัวไม่ไป มือไม่คล่อง ตาเห็นไม่ชัด สภาพร่างกายทั้งนั้น</p>
+                        <small class="text-muted">
+                            <strong>แก้ปัญหา</strong>หาแว่นสายตา แว่นกรองแสง ออกกำลังกายนิ้ว เรียนไปเรื่อยๆไม่เร่ง
+                        </small>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="challenges-card text-center p-4">
+                        <i class="fa-solid fa-language fa-3x text-info mb-3"></i>
+                        <h4>ภาษาอังกฤษไม่คล่อง </h4>
+                        <p>ภาษาอังกฤษเยอะ แล้วเป็นเฉพาะด้านคอม ความหมายบางอย่างไม่เคยรู้มาก่อนเลย</p>
+                        <small class="text-muted">
+                            <strong>หาที่พึ่ง</strong> กุูลเกิ้ล ai ที่ใช้ฟรี เป็นอีกหนึ่งอาจารย์ที่สำคัญ
+                        </small>
+                    </div>
+                </div>
+                 <div class="col-md-4 mb-4">
+                    <div class="challenges-card text-center p-4">
+                        <i class="fa-solid fa-brain fa-3x text-info mb-3"></i>
+                        <h4>รูปแบบการเขียน เครื่องมือการสร้างมีมาก  </h4>
+                        <p>ภาษา dev เขาเรียกมี framwork ,library มาก จำไม่ไหว</p>
+                        <small class="text-muted">
+                            <strong>ทางเลือก</strong> เลือกอันที่ง่าย แต่ทำให้คล่อง
+                        </small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--golds section-->
+    <section id="golds class py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">
+                <i class="fa-solid fa-bullseye text-success"></i> สิ่งที่คาดหวัง
+            </h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card-border-success h-100">
+                        <div class="card-header bg-success text-white">
+                            <h4><i class="fa-solid fa-flag-checkered text-dark"></i>  เป้าหมายระยะสั้น</h4>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">
+                                    <i class="fa-solid fa-check text-success"></i>เข้าใจ html css bootstrap
+                                </li>
+                                <li class="list-group-item">
+                                    <i class="fa-solid fa-check text-success"></i>สร้างเว็บแบบ static ง่ายๆได้
+                                </li>
+                                <li class="list-group-item">
+                                    <i class="fa-solid fa-check text-success"></i>รู้จักการใช้ git github
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card border-primary h-100">
+                        <div class="card-header bg-primary text-white">
+                            <h4><i class="fa-solid fa-rocket"></i> เป้าหมายระยะยาว</h4>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group-item">
+                                <li class="fa-solid fa-star text-warning"></li>
+                                    เรียน react ได้จบ
+                                <li class="fa-solid fa-star text-warning"></li>
+                                    สร้างเว็บไชต์ได้จริง
+                                <li class="fa-solid fa-star text-warning"></li>
+                                    เป็น frontend-dev และสามารถสร้างรายได้ได้
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--conclusion section-->
+    <section id="conclusion" class="py-5 bg-secondary text-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-10 text-center">
+                    <h2 class="mb-4">
+                        <i class="fa-solid fa-heart text-warning"></i>  ส่งท้าย
+                    </h2>
+                    <p class="lead">
+                        ผมรู้ว่าเส้นทางนี้มันไม่ได้ง่ายเลย การที่ต้องเรียนรู้เองในสื่งที่ไม่เคยสัมผัสมาก่อน
+                        บวกกับอายุที่เหมือนจะเกินวัยที่ต้องมาเรียนรู้ และไม่รู้ว่าจะประสบความสำเร็จไหม
+                        จะเอาไปใช้ได้จริงไหม นั่นไม่ใช่คำตอบที่ผมต้องการคิด หรือฟัง คำถามและคำตอบเดียว ณ
+                        เวลานี้จะทำให้ถึงที่สุด แม้จะต้องใช้เวลานานกว่าที่คิดและหวังไว้ มันคงไม่สายหรือช้าไปหรอก ผมบอกตัวเองแบบนี้ทุกวันครับ
+                    </p>
+                    <blockquote class="blockquote border-start border-5 border-warning ps-5 mb-4">
+                        "ผมเฝ้าถาม ai เสมอ ว่าช้าไปไหมที่จะทำสื่งนี้ คำตอบที่ได้ เริ่มต้นช้า แต่ไม่มีวันสาย ขอแค่ลงมือทำ
+                        ใช้จุดอ่อนเรื่องอายุมาเป็นจุดแข็งเรื่องประสบการ์ณชีวิตที่มี มาใช้ให้เกิดประโยชน์ ผมก็เชื่อเช่นนั้นว่า
+                        มันเป็นไปได้ และผมจะทำมันให้ได้"
+                    </blockquote>
+                    <p>เวับไซต์นี้เป็นเว็บแรกที่ผมจะเอาลง github เพื่อประกาศให้ทุกคนรับรู้ว่าผมจะสู้และพยายามต่อไป
+                        แม้ว่าเว็บนี้จะไม่ใช่ฝีมือผมเองล้วนๆแต่มี ai ช่วยนำทางก็ตาม หากแต่หวังว่าใครที่ได้เห็น
+                        แล้วอยากให้คำแนะนำ ให้ความรู้แก่ผม ผมยินดีเป็นอย่างยิ่งครับ
+                    </p>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--footer-->
+    <footer class="footer bg-dark text-white text-center py-2">
+        <div class="container text-center">
+            <h2 class="display-4  mb-3 text-warning ">I am Joe</h2>
+            <div class="d-flex justify-content-center mt-3 ">
+                <a href="https://www.facebook.com/chelim.keiyrti.sub.kha" target="_blank" class="text-white fs-5 mx-3 text-decoration-none">
+                    <i class="fa-brands fa-facebook fa-1.5x "></i>
+                    <p class="small ">facebook</p>
+                </a>
+                <a href="https://line.me/ti/p/~+66965263979" target="_blank" class="text-white fs-5 mx-3 text-decoration-none">
+                    <i class="fa-brands fa-line fa-1.5x "></i>
+                    <p class="small">line</p>
+                </a>
+           
+                <a href="tel:0965263979" class="text-white fs-5 mx-3"><i class="fas fa-phone ">  096-5263979</i></a>
+            </div>    
+            <p class="mb-0 fs-5"> 2026 my coding journey</p> 
+        </div>
+        <small class="text-white ">พร้อมเรียนรู้ และรู้เรียน</small>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

@@ -28,7 +28,7 @@
         }
       
         .item{                                  /*เริ่มต้นให้ทุก item*/
-            background: yellow;
+            background: rgb(224, 224, 17);
             border: 1px solid black;
            /* width: 200px;*/
             margin: 10px;
@@ -50,7 +50,26 @@
         .item-4{
             flex-basis: 200px;      /*  ค่าความยืดหยุ่่นเริ่มต้น คือยาวเริ่มต้น*/
         }
-
+        #flex-container{
+            display: flex;
+            height: 75vh ;
+            background-color: rgb(56, 56, 44);
+           flex-direction: column;  /*row=แนวนอน*/
+           justify-content: center; /*flex-start=ชิดซ้าย ,center=กลาาง*/
+           align-items: start;
+          
+           
+        }
+        .box{
+            background-color: aqua;
+            border: 1px solid black;
+            border-radius: 5px;
+            width: 100px;
+            height: 100px;
+            margin: 10px;
+            padding: 5px;
+          
+        }
     </style>
 
 
@@ -83,9 +102,22 @@
 
 
     </div>
-
-
+    <hr>
+    <div  id="flex-container">
+        <div class="box box-1">
+            <h3>box-1</h3>
+        </div>
     
+    
+        <div class="box box-2">
+            <h3>box-2</h3>
+        </div>
+         <div class="box box-3">
+            <h3>box-3</h3>
+        </div>
+    </div>
+      
+   
 </body>
 </html>
   
